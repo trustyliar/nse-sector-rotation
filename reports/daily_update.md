@@ -1,12 +1,11 @@
 # Daily update report
 
-Run: 2026-11-30 10:46 UTC; range 2026-11-28 to 2026-11-30
+Run: 2026-11-30 14:37 UTC; range 2026-11-28 to 2026-11-30
 
 ## Days
 
-- 2026-11-30: NSE unreachable (not_published); used Yahoo, 2642 stocks
-- 2026-11-30: 2642 stocks from yahoo
-- Yahoo cross-check: 2,642 stock-days compared since 2026-11-28, 0 differ >2% (0 stocks)
+- 2026-11-30: 2643 stocks from nse; vs stored: 2642 common, 0 differ >1%, 0 differ >5%, only-NSE 1, only-stored 0; prev-close mismatches 0/2643
+- Yahoo cross-check: 2,643 stock-days compared since 2026-11-28, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
 
