@@ -1,15 +1,17 @@
 # Daily update report
 
-Run: 2026-12-01 06:43 UTC; range 2026-12-01 to 2026-12-01
+Run: 2026-12-01 10:47 UTC; range 2026-12-01 to 2026-12-01
 
 ## Days
 
-- 2026-12-01: skipped (not_published)
-- Yahoo cross-check: 0 stock-days compared since 2026-12-01, 0 differ >2% (0 stocks)
+- 2026-12-01: NSE unreachable (not_published); used Yahoo, 2629 stocks
+- 2026-12-01: 2629 stocks from yahoo
+- Yahoo cross-check: 2,629 stock-days compared since 2026-12-01, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
 
 - 2026-11-25 BONLON: factor 0.89267 (yahoo_crosscheck)
+- 2026-11-30 INTERARCH: factor 0.2 (yahoo_crosscheck)
 - 2026-11-23 ROLLT: factor 0.961686 (yahoo_crosscheck)
 - 2026-11-20 SMLMAH: factor 0.915003 (yahoo_crosscheck)
 - 2026-11-30 TECHM: factor 0.5 (yahoo_crosscheck)
