@@ -26,6 +26,8 @@ def table(months=24):
         r5 = 100 * (w5["high"].max() - w5["low"].min()) / last
         adr = 100 * ((hi / lo - 1).tail(20)).mean()
         ema = lambda k: cl.ewm(span=k, adjust=False).mean().iloc[-1] if n >= k else np.nan
+        if n >= 100 and last < cl.ewm(span=100, adjust=False).mean().iloc[-1]:
+            continue
         v5, v20 = d["volume"].tail(5).mean(), d["volume"].tail(20).mean()
         out.append(dict(symbol=sym, sessions=n, close=last, vs_list=100 * (last / cl.iloc[0] - 1), off_ath=100 * (last / hi.max() - 1),
                         r5=r5, adr=adr, tight=r5 / adr if adr else np.nan, e10=100 * (last / ema(10) - 1) if n >= 10 else np.nan,

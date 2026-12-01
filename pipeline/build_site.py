@@ -185,7 +185,7 @@ ibody = (f'<p class="note">Stocks listed on NSE in the last 24 months ({len(it)}
          '<div class="tw"><table><thead><tr><th>#</th><th class="l">Stock</th><th class="l">Industry</th><th>Listed</th><th>Sessions</th><th>Close</th><th>vs listing-day close</th>'
          '<th>Off high</th><th>5-day range</th><th>ADR</th><th>Tightness</th><th>vs 10 EMA</th><th>vs 20 EMA</th><th>Vol 5d / 20d</th><th>Turnover (cr)</th><th>Mcap (cr)</th></tr></thead>'
          f'<tbody id="b">{irows}</tbody></table></div>'
-         '<ul class="note"><li><b>Tightness</b> = the 5-day high-to-low range divided by the average daily range (ADR, 20 sessions). 1.5 or less means the last week has been quiet compared with normal. Stocks with under 10 sessions of history are listed last with no ratio.</li>'
+         '<ul class="note"><li><b>Tightness</b> = the 5-day high-to-low range divided by the average daily range (ADR, 20 sessions). 1.5 or less means the last week has been quiet compared with normal. Stocks with under 10 sessions of history are listed last with no ratio.</li><li>Stocks with 100 or more sessions of history that close below their 100 EMA are left out.</li>'
          '<li><b>Off high</b> is the distance below the highest high since listing. <b>Vol 5d / 20d</b> under 1 means volume is drying up. The list is every new NSE listing, so a few are not IPOs (relistings, demerged companies); filter those out by hand.</li></ul>')
 ijs = ('<script>const $=i=>document.getElementById(i),q=$("q"),n=$("n"),w=$("w"),'
        'f=()=>document.querySelectorAll("#b tr").forEach(r=>r.style.display=(!n.value||r.dataset.i==n.value)&&(!w.value||r.dataset.t==w.value)&&(!q.value||r.textContent.toLowerCase().includes(q.value.toLowerCase()))?"":"none");'
