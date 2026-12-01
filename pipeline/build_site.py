@@ -32,7 +32,7 @@ SORT = ('<script>document.querySelectorAll("th").forEach((th,i)=>{th.title="Clic
 
 
 def nav(on):
-    items = (("index.html", "Regime"), ("sectors.html", "Sectors"), ("setups.html", "Setups"), ("fundamentals.html", "Fundamentals"), ("journal.html", "Journal"))
+    items = (("index.html", "Regime"), ("sectors.html", "Sectors"), ("setups.html", "Setups"), ("ipo.html", "IPOs"), ("fundamentals.html", "Fundamentals"), ("journal.html", "Journal"))
     return "<nav><b>Swing<i>Desk</i></b>" + "".join(f'<a href="{h}"{" class=on" if t == on else ""}>{t}</a>' for h, t in items) + "</nav>"
 
 
@@ -165,6 +165,38 @@ js = ('<script>const $=i=>document.getElementById(i),k=$("k"),t=$("t"),q=$("q"),
       '.concat(vis().map(r=>[...r.cells].map(cell).join(","))).join("\\n"),"text/csv");'
       '$("dt").onclick=()=>save("nse-setups-"+day+".txt",vis().map(r=>"NSE:"+r.cells[1].textContent.trim().replace(/[&-]/g,"_")).join(","),"text/plain")</script>')
 (docs / "setups.html").write_text(page("NSE setups", "Setups", body, js))
+
+# IPOs: recent listings with tightness measures
+import ipo as _ipo
+it = _ipo.table()
+ind = sorted(it["yahoo_industry"].dropna().unique())
+f1 = lambda v, s="": "-" if pd.isna(v) else f"{v:,.1f}{s}"
+irows = "".join(
+    f'<tr data-i="{r.yahoo_industry if isinstance(r.yahoo_industry, str) else ""}" data-t="{1 if r.ok and r.tight <= 1.5 else 0}">'
+    f'<td>{i + 1}</td><td class="l"><b>{r.symbol}</b> <span class="sm">{r["name"].replace(" Limited", "")}</span></td>'
+    f'<td class="l sm">{r.yahoo_industry if isinstance(r.yahoo_industry, str) else "-"}</td><td data-v="{r.l:%Y%m%d}">{r.l:%d %b %Y}</td><td>{r.sessions}</td>'
+    f'<td>{r.close:,.2f}</td><td>{f1(r.vs_list, "%")}</td><td>{f1(r.off_ath, "%")}</td><td>{f1(r.r5, "%")}</td><td>{f1(r.adr, "%")}</td>'
+    f'<td data-v="{r.tight if r.ok and not pd.isna(r.tight) else 99:.2f}">{"-" if not r.ok else f"{r.tight:.2f}"}</td><td>{f1(r.e10, "%")}</td><td>{f1(r.e20, "%")}</td>'
+    f'<td>{f1(r.volr)}</td><td>{f1(r.turn)}</td><td>{f1(r.mcap_cr)}</td></tr>' for i, r in it.iterrows())
+ibody = (f'<p class="note">Stocks listed on NSE in the last 24 months ({len(it)}), tightest first. Filter by industry or show only tight ones.</p>'
+         '<input id="q" placeholder="Search stock"><select id="n"><option value="">All industries</option>' + "".join(f"<option>{x}</option>" for x in ind) + '</select>'
+         '<select id="w"><option value="">All</option><option value="1">Tight only (ratio 1.5 or less)</option></select>'
+         '<button id="dx">Download Excel (CSV)</button><button id="dt">Download TradingView watchlist</button>'
+         '<div class="tw"><table><thead><tr><th>#</th><th class="l">Stock</th><th class="l">Industry</th><th>Listed</th><th>Sessions</th><th>Close</th><th>vs listing-day close</th>'
+         '<th>Off high</th><th>5-day range</th><th>ADR</th><th>Tightness</th><th>vs 10 EMA</th><th>vs 20 EMA</th><th>Vol 5d / 20d</th><th>Turnover (cr)</th><th>Mcap (cr)</th></tr></thead>'
+         f'<tbody id="b">{irows}</tbody></table></div>'
+         '<ul class="note"><li><b>Tightness</b> = the 5-day high-to-low range divided by the average daily range (ADR, 20 sessions). 1.5 or less means the last week has been quiet compared with normal. Stocks with under 10 sessions of history are listed last with no ratio.</li>'
+         '<li><b>Off high</b> is the distance below the highest high since listing. <b>Vol 5d / 20d</b> under 1 means volume is drying up. The list is every new NSE listing, so a few are not IPOs (relistings, demerged companies); filter those out by hand.</li></ul>')
+ijs = ('<script>const $=i=>document.getElementById(i),q=$("q"),n=$("n"),w=$("w"),'
+       'f=()=>document.querySelectorAll("#b tr").forEach(r=>r.style.display=(!n.value||r.dataset.i==n.value)&&(!w.value||r.dataset.t==w.value)&&(!q.value||r.textContent.toLowerCase().includes(q.value.toLowerCase()))?"":"none");'
+       'n.onchange=w.onchange=q.oninput=f;'
+       'const vis=()=>[...document.querySelectorAll("#b tr")].filter(r=>r.style.display!="none"),'
+       'save=(name,text,type)=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click()},'
+       'cell=c=>\'"\'+c.textContent.trim().replace(/"/g,\'""\')+\'"\',day=new Date().toISOString().slice(0,10);'
+       '$("dx").onclick=()=>save("nse-ipos-"+day+".csv","\\ufeff"+[[...document.querySelectorAll("thead th")].map(cell).join(",")]'
+       '.concat(vis().map(r=>[...r.cells].map(cell).join(","))).join("\\n"),"text/csv");'
+       '$("dt").onclick=()=>save("nse-ipos-"+day+".txt",vis().map(r=>"NSE:"+r.cells[1].querySelector("b").textContent.trim().replace(/[&-]/g,"_")).join(","),"text/plain")</script>')
+(docs / "ipo.html").write_text(page("NSE recent listings", "IPOs", ibody, ijs))
 # Fundamentals: setups joined with quarterly growth numbers (a separate section; the setup scoring is untouched)
 fpath = DATA / "meta" / "fundamentals.csv"
 if fpath.exists():
