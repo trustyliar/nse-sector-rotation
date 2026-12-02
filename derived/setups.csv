@@ -1,289 +1,284 @@
 symbol,theme,rank_score,quality,grade,tags,setup,stage,trigger,stop,risk,rs,close,adr,runup,depth,range5,vs_ema10,vs_ema20,vol_ratio,base_days,turnover_cr
-UNITEDPOLY,Textiles,86.7,85.4,A+,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,54.8,53.0,3.3,91,53.44,7.3,37.0,10.4,8.2,-0.2,0.9,0.4,7,1.0
-SAILIFE,Diagnostics,85.8,86.4,A+,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Ready,1874.4,1827.0,2.5,95,1851.2,4.5,44.0,5.3,5.6,2.3,5.1,0.55,11,113.3
-AMANTA,Pharma,84.9,87.9,A+,Flag after big move; Tight range; Inside day; Narrowest in 7; At 20 EMA; At 50 EMA,Flag after big move; Tight range; Inside day; Narrowest in 7; At 20 EMA; At 50 EMA,Ready,214.5,204.84,4.5,93,209.95,8.5,62.0,14.6,11.9,-1.4,0.7,0.58,8,4.3
-KMCSHIL,Hospitals,84.7,87.9,A+,Flag after big move; Tight range; Inside day; Narrowest in 7; At 10 EMA; Volume dry-up,Flag after big move; Tight range; Inside day; Narrowest in 7; At 10 EMA; Volume dry-up,Ready,190.6,186.0,2.4,89,189.66,5.5,52.0,9.8,5.5,1.3,5.1,0.36,6,6.2
-CNL,Electronics & Computer Distribution,84.1,88.6,A+,Tight range; Inside day; Narrowest in 7; At 20 EMA; Volume dry-up,Tight range; Inside day; Narrowest in 7; At 20 EMA; Volume dry-up,Ready,1324.5,1288.8,2.7,95,1307.0,6.3,59.0,15.7,9.3,-2.0,-1.0,0.38,12,2.1
-APLLTD,Pharma,83.6,88.9,A+,Flag after big move; Tight range; At 10 EMA,Flag after big move; Tight range; At 10 EMA,Ready,1048.0,1017.4,2.9,83,1024.9,4.5,44.0,4.7,4.2,0.6,3.7,0.58,10,34.3
-AARTIDRUGS,Pharma,83.5,90.7,A+,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; Volume dry-up,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; Volume dry-up,Ready,500.5,490.7,2.0,77,494.5,4.5,43.0,6.3,5.3,0.9,3.1,0.17,11,15.3
-GYFTR,Specialty Business Services,83.4,89.5,A+,Flag after big move; Tight range; At 20 EMA; Volume dry-up,Flag after big move; Tight range; At 20 EMA; Volume dry-up,Ready,217.81,211.34,3.0,84,212.75,4.7,53.0,9.1,6.5,-1.8,1.3,0.32,9,5.3
-SAREGAMA,Entertainment,82.8,83.6,A+,Tight range; Inside day; At 20 EMA; Volume dry-up,Tight range; Inside day; At 20 EMA; Volume dry-up,Ready,614.65,602.0,2.1,89,609.05,4.4,45.0,12.2,6.5,-3.0,-1.6,0.34,8,42.5
-ALEMBICLTD,Real Estate,82.1,85.0,A+,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,110.55,106.89,3.3,71,108.5,5.5,42.0,8.2,7.6,1.5,3.0,0.35,11,8.3
-MOTILALOFS,Capital Markets,81.6,81.6,A+,Flag after big move; Tight range; At 10 EMA,Flag after big move; Tight range; At 10 EMA,Ready,1253.0,1210.7,3.4,85,1224.9,4.1,44.0,4.1,4.0,1.1,4.3,0.99,9,195.3
-NELCAST,Metal Fabrication,81.4,88.4,A+,Tight range; Narrowest in 7; At 20 EMA; Volume dry-up,Tight range; Narrowest in 7; At 20 EMA; Volume dry-up,Ready,147.57,143.55,2.7,76,144.14,5.7,64.0,16.4,8.9,-1.8,-1.4,0.46,19,4.2
-AEROPLANE,Farm Products,80.7,81.7,A+,Flag after big move; At 20 EMA; Volume dry-up,Flag after big move; At 20 EMA; Volume dry-up,Ready,246.8,231.0,6.4,96,235.52,4.9,32.0,6.5,8.4,-1.0,0.4,0.32,12,10.6
-ALICON,Metal Fabrication,80.6,83.6,A+,Flag after big move; Inside day; Narrowest in 7; At 10 EMA; Volume dry-up,Flag after big move; Inside day; Narrowest in 7; At 10 EMA; Volume dry-up,Ready,1011.95,987.65,2.4,88,1004.75,5.9,44.0,9.6,12.9,1.2,4.9,0.39,6,4.1
-PARAGMILK,FMCG Foods,80.4,85.1,A+,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Turning up off EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Turning up off EMA; Volume dry-up,Triggered today,344.2,319.0,7.3,87,339.35,6.4,51.0,3.3,10.6,3.3,6.2,0.47,9,45.4
-AJMERA,Real Estate,79.9,79.5,A+,Flag after big move; Tight range; Narrowest in 7; At 10 EMA,Flag after big move; Tight range; Narrowest in 7; At 10 EMA,Ready,161.17,156.16,3.1,78,157.6,6.1,49.0,7.2,7.6,3.0,8.3,0.67,5,8.8
-PVRINOX,Entertainment,79.7,77.9,A+,Flag after big move; Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Flag after big move; Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Ready,1684.0,1640.0,2.6,92,1650.9,3.7,37.0,5.5,5.8,-0.4,1.9,0.68,7,115.7
-ROLEXRINGS,Metal Fabrication,79.6,81.4,A+,Inside day; At 20 EMA,Inside day; At 20 EMA,Ready,196.46,190.27,3.2,90,192.25,4.7,49.0,12.6,8.7,-1.4,-0.8,0.49,12,33.3
-PNB,PSU Banks,79.5,76.1,A+,Flag after big move; Tight range; At 10 EMA,Flag after big move; Tight range; At 10 EMA,Ready,152.61,148.73,2.5,87,150.14,3.3,42.0,4.1,5.1,1.7,5.6,1.02,7,537.3
-BOROLTD,Consumer Durables,79.5,87.9,A+,Flag after big move; Inside day; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Inside day; At 10 EMA; At 20 EMA; Volume dry-up,Ready,319.85,304.7,4.7,82,317.85,4.4,52.0,8.4,8.4,0.6,2.4,0.21,10,6.5
-EMCURE,Pharma,79.1,79.6,A+,Flag after big move; Tight range; At 10 EMA,Flag after big move; Tight range; At 10 EMA,Ready,2403.8,2320.0,3.5,91,2352.3,3.9,42.0,3.2,4.9,1.6,4.6,1.31,15,49.5
-NEOGEN,Specialty Chemicals,79.0,82.3,A+,Flag after big move; At 10 EMA; Volume dry-up,Flag after big move; At 10 EMA; Volume dry-up,Ready,2967.8,2839.0,4.3,96,2855.4,5.3,47.0,3.9,9.4,1.6,5.1,0.44,6,23.7
-KROSS,Auto Ancillaries,79.0,76.8,A+,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,289.0,276.35,4.4,92,278.65,4.6,59.0,14.6,8.5,-0.2,-0.9,0.77,29,24.2
-STYLEBAAZA,Apparel Retail,78.9,79.8,A+,Flag after big move; Tight range; At 10 EMA,Flag after big move; Tight range; At 10 EMA,Ready,536.0,517.05,3.5,94,534.35,5.5,56.0,2.0,8.3,5.2,11.7,1.12,7,114.7
-KMEW,Shipping,78.8,79.4,A+,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Ready,734.2,706.75,3.7,97,711.15,5.5,32.0,8.0,8.0,1.3,3.0,0.48,9,32.1
-SOUTHBANK,Private Banks,78.3,76.7,A+,At 20 EMA,At 20 EMA,Ready,59.16,57.5,2.8,89,57.86,3.1,36.0,7.5,6.0,-1.1,-0.2,0.72,11,78.8
-MMFL,Metal Fabrication,78.1,78.2,A+,Flag after big move; At 10 EMA; Turning up off EMA,Flag after big move; At 10 EMA; Turning up off EMA,Triggered today,677.75,634.85,6.3,93,665.45,5.9,53.0,5.3,13.9,5.1,7.8,0.41,9,9.6
-MINDACORP,Auto Ancillaries,78.1,82.2,A+,Flag after big move; Tight range; At 10 EMA; At 20 EMA,Flag after big move; Tight range; At 10 EMA; At 20 EMA,Ready,727.5,713.05,2.0,70,721.65,3.9,32.0,5.4,3.7,0.4,1.9,0.66,7,18.0
-KPL,Pharma,78.0,80.6,A+,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Ready,4235.9,4120.0,2.7,82,4165.5,5.3,33.0,3.1,4.7,1.5,4.3,0.61,7,14.9
-UNOMINDA,Auto Ancillaries,77.7,81.2,A+,Flag after big move; Tight range; Narrowest in 7; At 10 EMA,Flag after big move; Tight range; Narrowest in 7; At 10 EMA,Ready,1392.6,1371.6,1.5,71,1374.6,3.4,37.0,2.5,3.3,0.5,3.4,0.71,7,150.5
-ENTERO,Medical Distribution,77.6,80.2,A+,Tight range; At 20 EMA,Tight range; At 20 EMA,Ready,1874.0,1817.4,3.0,90,1837.1,5.5,49.0,14.1,8.1,-1.8,-0.8,0.67,14,20.7
-HINDOILEXP,Oil & Gas,77.0,83.6,A+,Flag after big move; Tight range; Inside day; Narrowest in 7; Volume dry-up,Flag after big move; Tight range; Inside day; Narrowest in 7; Volume dry-up,Ready,232.61,226.39,2.7,91,227.14,6.7,65.0,4.9,11.3,4.7,11.8,0.59,8,19.5
-ATHERENERG,Automobiles,76.9,78.7,A+,Flag after big move; Inside day; At 10 EMA; Volume dry-up,Flag after big move; Inside day; At 10 EMA; Volume dry-up,Ready,1982.6,1940.2,2.1,98,1955.0,3.6,50.0,3.3,7.6,1.6,4.6,0.52,10,379.5
-KWIL,FMCG Foods,76.9,81.6,A+,Flag after big move; Tight range; At 20 EMA,Flag after big move; Tight range; At 20 EMA,Ready,42.42,41.16,3.0,81,41.31,4.5,31.0,7.3,5.8,-0.6,1.2,0.62,7,33.9
-UNIMECH,Defence,76.8,69.5,A,Flag after big move; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; At 10 EMA; At 20 EMA; Volume dry-up,Ready,1917.0,1825.6,4.8,95,1854.2,4.9,39.0,8.5,12.7,1.9,3.0,0.55,12,25.6
-GRWRHITECH,Specialty Chemicals,76.3,80.6,A+,Flag after big move; At 20 EMA; At 50 EMA,Flag after big move; At 20 EMA; At 50 EMA,Ready,7697.5,7429.0,3.5,88,7577.5,4.0,41.0,6.2,8.8,-0.7,0.0,0.56,13,39.0
-VRLLOG,Trucking,75.8,80.2,A+,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Turning up off EMA,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Turning up off EMA,Triggered today,339.4,315.95,6.9,81,334.1,6.3,42.0,4.6,9.9,2.4,3.9,0.51,8,27.6
-TCPLPACK,Packaging & Containers,75.8,76.2,A+,Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Ready,4372.1,4285.1,2.0,89,4342.8,5.0,26.0,8.0,5.3,-0.5,-0.2,0.57,16,4.1
-TIPSMUSIC,Entertainment,75.7,73.5,A,Inside day; At 20 EMA; Volume dry-up,Inside day; At 20 EMA; Volume dry-up,Ready,780.0,764.95,1.9,86,777.8,3.9,35.0,6.8,10.2,-0.8,-0.4,0.37,9,28.9
-MARSONS,Electricals & Power Equipment,75.6,88.6,A+,Flag after big move; Tight range; Inside day; Narrowest in 7; At 20 EMA,Flag after big move; Tight range; Inside day; Narrowest in 7; At 20 EMA,Ready,156.99,152.01,3.2,72,152.64,6.3,52.0,11.7,7.4,-0.7,1.1,0.65,10,60.0
-APOLLO,Defence,75.6,71.6,A,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; At 20 EMA,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; At 20 EMA,Ready,446.2,434.35,2.7,82,437.5,5.1,32.0,8.5,8.4,0.3,1.0,0.77,11,410.5
-GABRIEL,Auto Ancillaries,75.1,73.0,A,Flag after big move; Tight range; Narrowest in 7; At 20 EMA; Volume dry-up,Flag after big move; Tight range; Narrowest in 7; At 20 EMA; Volume dry-up,Ready,1521.9,1488.4,2.2,85,1499.0,4.6,31.0,11.3,7.7,-1.1,0.3,0.83,12,32.1
-HONASA,FMCG Personal Care,75.0,67.5,A,Flag after big move; Inside day; Narrowest in 7; At 10 EMA,Flag after big move; Inside day; Narrowest in 7; At 10 EMA,Ready,533.9,521.0,2.4,89,524.05,3.8,34.0,5.6,9.3,0.5,3.3,0.92,4,67.2
-MANAKCOAT,Metal Fabrication,74.9,74.4,A,Flag after big move; Narrowest in 7; At 10 EMA,Flag after big move; Narrowest in 7; At 10 EMA,Ready,169.0,164.45,2.7,89,166.35,5.9,60.0,10.0,11.9,2.4,5.0,1.92,12,10.7
-NILKAMAL,Consumer Durables,74.3,78.9,A+,Flag after big move; At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA; Volume dry-up,Flag after big move; At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA; Volume dry-up,Triggered today,2048.8,1962.1,4.2,85,2039.7,4.4,45.0,10.5,7.6,0.5,0.7,0.39,10,5.9
-SMSPHARMA,Pharma,74.2,71.4,A,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA; Volume dry-up,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA; Volume dry-up,Triggered today,503.45,480.0,4.7,93,496.75,4.0,32.0,7.1,8.2,2.3,2.5,0.43,18,14.1
-MANCREDIT,NBFC,73.9,84.5,A+,Flag after big move; At 20 EMA,Flag after big move; At 20 EMA,Ready,264.05,252.3,4.4,77,253.75,4.3,44.0,13.0,8.0,-0.9,0.6,0.45,10,1.8
-TECHNOCRAF,Infrastructure Operations,73.5,74.2,A,Flag after big move; Tight range; At 10 EMA; Turning up off EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; Turning up off EMA; Volume dry-up,Ready,522.7,509.95,2.4,89,514.0,5.4,32.0,9.6,7.5,2.2,3.1,0.66,18,45.5
-ROTO,Capital Goods,73.1,76.8,A+,Flag after big move; Tight range; Inside day; Narrowest in 7; At 20 EMA; Volume dry-up,Flag after big move; Tight range; Inside day; Narrowest in 7; At 20 EMA; Volume dry-up,Ready,70.13,68.11,2.9,73,68.9,4.5,45.0,13.8,6.1,-0.8,1.0,0.98,12,3.1
-ALIVUS,Pharma,73.1,71.9,A,Tight range; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Tight range; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Ready,1459.0,1422.2,2.5,86,1426.6,3.8,30.0,9.4,3.9,-0.4,-0.2,1.57,15,44.8
-AVADHSUGAR,Sugar,72.8,59.6,B,Flag after big move; Turning up off EMA,Flag after big move; Turning up off EMA,Triggered today,919.8,868.25,5.6,96,911.9,5.1,45.0,10.9,13.0,5.4,6.2,0.53,32,5.3
-SANGAMIND,Textiles,72.5,64.8,B,Tight range; At 10 EMA,Tight range; At 10 EMA,Ready,711.5,688.05,3.3,87,701.05,4.5,25.0,1.7,6.5,3.4,6.4,1.31,8,3.5
-SANATHAN,Textiles,72.4,65.5,A,Flag after big move; At 10 EMA; At 20 EMA,Flag after big move; At 10 EMA; At 20 EMA,Ready,589.0,555.05,5.8,84,577.55,4.7,30.0,6.5,9.5,1.5,2.7,0.85,9,6.1
-MBAPL,Fertilisers & Agrochem,72.1,74.3,A,Flag after big move; Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Flag after big move; Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Ready,197.8,193.25,2.3,97,195.98,3.9,34.0,6.2,5.4,1.0,2.8,0.95,10,17.6
-VIJAYA,Diagnostics,72.0,68.8,A,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Ready,1579.1,1542.0,2.3,83,1548.2,4.4,24.0,6.7,7.9,0.1,2.1,0.56,4,21.1
-GROWW,Capital Markets,71.8,67.2,A,Flag after big move; At 10 EMA,Flag after big move; At 10 EMA,Ready,231.1,222.32,3.8,83,225.68,3.5,31.0,3.3,6.8,1.7,3.7,1.38,9,768.2
-AVTNPL,Specialty Chemicals,71.7,73.6,A,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA; Volume dry-up,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA; Volume dry-up,Triggered today,105.89,98.0,7.5,88,101.87,5.2,31.0,6.1,10.7,2.4,3.5,0.38,9,3.6
-SEJALLTD,Building Products,70.7,78.5,A+,Flag after big move; At 20 EMA; Volume dry-up,Flag after big move; At 20 EMA; Volume dry-up,Ready,917.15,880.45,4.0,72,886.25,6.5,74.0,13.5,11.6,-1.3,0.3,0.84,31,2.6
-LENSKART,Medical Instruments & Supplies,70.6,69.4,A,Tight range; At 10 EMA; At 20 EMA,Tight range; At 10 EMA; At 20 EMA,Ready,746.55,719.05,3.7,90,728.5,3.1,24.0,4.5,5.1,0.4,1.5,1.32,17,291.6
-KDDL,Jewellery,70.5,67.3,A,Flag after big move; Tight range; Inside day; Narrowest in 7,Flag after big move; Tight range; Inside day; Narrowest in 7,Ready,4837.5,4725.5,2.3,94,4768.8,5.8,48.0,8.3,8.5,4.2,8.3,0.97,8,20.5
-UNIONBANK,PSU Banks,70.1,62.3,B,Flag after big move; At 10 EMA,Flag after big move; At 10 EMA,Ready,218.75,212.15,3.0,85,215.85,2.7,31.0,1.8,4.9,2.6,5.7,0.89,5,270.8
-NUVAMA,Asset Management,70.1,71.8,A,At 10 EMA; At 20 EMA; At 50 EMA,At 10 EMA; At 20 EMA; At 50 EMA,Ready,1913.7,1801.4,5.9,72,1841.0,4.3,23.0,6.3,9.5,0.6,1.0,0.55,12,47.9
-MENONBE,Auto Ancillaries,70.0,61.1,B,Flag after big move; Narrowest in 7,Flag after big move; Narrowest in 7,Ready,346.45,335.0,3.3,98,341.15,8.1,61.0,12.5,28.6,6.4,7.2,0.77,10,9.6
-DHANBANK,Private Banks,69.8,63.2,B,Flag after big move; Turning up off EMA; Breakout today,Flag after big move; Turning up off EMA; Breakout today,Extended,44.15,39.42,10.7,90,43.44,7.1,70.0,2.9,21.1,11.1,15.4,1.96,9,12.7
-TGVSL,Chemicals,69.7,76.6,A+,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,122.99,120.81,1.8,74,122.56,4.4,27.0,11.1,8.0,-0.3,0.5,0.43,12,2.3
-MACPOWER,Capital Goods,69.4,63.5,B,Flag after big move; At 10 EMA; Turning up off EMA,Flag after big move; At 10 EMA; Turning up off EMA,Ready,2321.2,2210.1,4.8,98,2302.1,6.2,45.0,6.0,18.0,6.1,6.9,0.76,14,10.6
-KPRMILL,Textiles,68.9,64.4,B,At 10 EMA; At 20 EMA,At 10 EMA; At 20 EMA,Ready,1229.0,1190.2,3.2,70,1208.6,3.2,26.0,3.1,6.7,0.9,2.6,2.01,9,43.9
-KOVAI,Hospitals,68.9,67.4,A,Tight range; Narrowest in 7; At 10 EMA,Tight range; Narrowest in 7; At 10 EMA,Ready,6770.0,6647.0,1.8,77,6677.0,3.1,20.0,2.0,4.7,1.5,4.0,0.91,4,3.6
-KOPRAN,Pharma,68.6,62.0,B,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA,Triggered today,291.8,264.7,9.3,96,285.95,6.6,37.0,5.8,16.7,4.5,6.0,1.04,4,10.9
-LALPATHLAB,Diagnostics,68.6,66.1,A,Tight range; Inside day; At 10 EMA; At 20 EMA,Tight range; Inside day; At 10 EMA; At 20 EMA,Ready,2037.4,1993.5,2.2,75,1999.2,3.2,16.0,3.8,5.0,-0.2,0.6,0.89,14,48.0
-PROTEAN,IT Services,68.5,74.8,A,Tight range; Inside day; At 10 EMA; Volume dry-up,Tight range; Inside day; At 10 EMA; Volume dry-up,Ready,712.0,696.2,2.2,70,704.25,5.1,27.0,4.7,5.9,1.5,3.3,0.7,12,23.6
-ENGINERSIN,Infra & Construction,68.4,70.8,A,Flag after big move; Inside day; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Inside day; At 10 EMA; At 20 EMA; Volume dry-up,Ready,311.0,299.9,3.6,88,308.5,4.1,37.0,4.7,9.8,2.7,3.8,0.5,13,83.0
-ROSSTECH,Defence,68.3,56.1,B,Flag after big move; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,1538.0,1506.9,2.0,96,1527.3,5.1,65.0,10.1,11.7,2.0,2.9,0.3,38,13.3
-FLUOROCHEM,Specialty Chemicals,68.1,70.7,A,Tight range; At 20 EMA,Tight range; At 20 EMA,Ready,4933.8,4771.5,3.3,79,4789.5,3.8,23.0,4.6,6.0,-0.5,0.9,0.78,6,47.6
-NRL,Waste Management,68.1,62.8,B,Flag after big move; At 10 EMA,Flag after big move; At 10 EMA,Ready,189.2,181.05,4.3,99,183.71,5.8,32.0,8.1,10.5,2.0,4.0,2.16,7,1.4
-RPEL,Chemicals,67.9,67.1,A,Flag after big move; Narrowest in 7,Flag after big move; Narrowest in 7,Ready,2024.9,1986.93,1.9,96,2001.0,4.7,34.0,2.4,9.8,3.7,6.0,0.86,9,18.7
-WHEELS,Auto Ancillaries,67.7,57.9,B,Flag after big move; At 20 EMA; Volume dry-up,Flag after big move; At 20 EMA; Volume dry-up,Ready,2292.6,2242.7,2.2,97,2262.3,5.4,32.0,11.2,15.6,2.1,1.1,0.47,12,13.1
-CEMPRO,Infra & Construction,67.7,70.7,A,Narrowest in 7; At 20 EMA; At 50 EMA; Volume dry-up,Narrowest in 7; At 20 EMA; At 50 EMA; Volume dry-up,Ready,1337.0,1308.7,2.1,85,1317.1,4.5,37.0,9.6,11.3,-3.4,-1.7,0.41,4,38.5
-KALYANKJIL,Jewellery,67.2,62.8,B,Flag after big move; Turning up off EMA,Flag after big move; Turning up off EMA,Triggered today,708.25,661.45,6.6,92,703.95,5.1,49.0,3.5,13.5,6.7,10.4,1.22,10,866.9
-DCBBANK,Private Banks,66.9,63.7,B,Flag after big move; Inside day; At 20 EMA,Flag after big move; Inside day; At 20 EMA,Ready,225.73,219.68,2.7,74,223.73,4.2,32.0,7.9,10.8,-1.2,0.8,0.81,4,23.6
-TEXINFRA,Real Estate,66.9,59.3,B,Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,126.06,123.8,1.8,79,125.22,4.0,20.0,6.3,9.1,1.7,2.2,0.9,14,2.5
-TANLA,Software,66.5,71.2,A,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA,Triggered today,664.0,614.36,7.5,78,657.8,5.0,54.0,11.0,14.6,1.1,1.5,0.57,12,46.9
-CPPLUS,Building Products,66.4,64.8,B,Flag after big move; Inside day,Flag after big move; Inside day,Ready,4381.9,4260.0,2.8,95,4272.8,3.8,39.0,7.5,8.4,1.9,3.5,0.79,32,70.0
-MMP,Metals & Mining,66.2,68.6,A,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA,Ready,487.8,455.3,6.7,94,478.95,6.0,42.0,7.9,10.6,4.5,5.5,0.46,32,1.8
-GUFICBIO,Pharma,66.2,65.3,A,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up,Ready,434.35,425.0,2.2,73,430.75,4.7,31.0,12.8,6.3,0.7,0.3,0.97,13,2.7
-MANORAMA,FMCG Foods,65.5,64.7,B,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,1900.9,1859.9,2.2,79,1865.1,3.9,30.0,13.7,6.6,-0.7,-1.2,1.01,12,20.8
-TASTYBITE,FMCG Foods,65.5,64.1,B,Flag after big move; Tight range; At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA,Flag after big move; Tight range; At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA,Triggered today,10700.0,10186.0,4.8,81,10634.0,5.5,36.0,9.5,9.2,2.7,3.4,0.72,9,4.8
-AMAGI,Software,65.3,67.7,A,Tight range; Inside day; At 10 EMA,Tight range; Inside day; At 10 EMA,Ready,588.75,580.15,1.5,83,585.55,3.7,18.0,4.3,5.8,1.7,2.9,0.72,17,10.3
-ONEPOINT,Specialty Business Services,65.3,59.9,B,Flag after big move,Flag after big move,Ready,77.5,74.8,3.5,90,77.05,5.4,64.0,12.0,15.5,5.4,5.3,0.66,32,16.5
-AAREYDRUGS,Pharma,65.2,60.6,B,Inside day; At 20 EMA; At 50 EMA,Inside day; At 20 EMA; At 50 EMA,Ready,113.97,108.25,5.0,83,109.6,5.1,17.0,6.2,9.6,-1.6,-0.9,0.87,6,2.5
-GALAPREC,Capital Goods,64.4,60.4,B,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,1158.9,1111.5,4.1,83,1117.8,5.5,36.0,15.3,11.9,-2.6,-2.6,0.61,13,3.2
-PPLPHARMA,Pharma,64.1,58.4,B,Flag after big move; Turning up off EMA,Flag after big move; Turning up off EMA,Triggered today,250.7,240.0,4.3,85,249.42,3.5,37.0,1.8,13.7,4.2,5.7,0.84,10,99.3
-INDHOTEL,Hotels,63.9,54.5,C,Flag after big move; Turning up off EMA,Flag after big move; Turning up off EMA,Triggered today,920.7,897.85,2.5,87,918.0,2.5,31.0,0.8,5.5,2.5,4.7,0.72,4,399.7
-NYKAA,Internet & E-commerce,63.8,58.8,B,Tight range; At 10 EMA; At 20 EMA,Tight range; At 10 EMA; At 20 EMA,Ready,363.7,356.65,1.9,80,359.0,2.7,18.0,2.5,4.1,0.5,1.2,0.93,10,155.2
-MANOMAY,Textiles,63.7,51.1,C,At 10 EMA,At 10 EMA,Ready,287.9,273.15,5.1,87,278.75,3.9,24.0,3.9,8.2,1.0,3.9,1.56,3,7.1
-AURUM,Real Estate,63.5,55.2,B,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Ready,227.78,221.02,3.0,75,224.53,4.0,25.0,16.3,10.7,2.8,3.4,0.28,30,2.3
-LICHSGFIN,Housing Finance,63.4,68.3,A,Tight range; At 10 EMA,Tight range; At 10 EMA,Ready,621.0,596.0,4.0,71,610.65,3.2,29.0,2.4,5.2,2.3,5.0,0.95,6,170.3
-MAXESTATES,Real Estate,63.4,52.5,C,Tight range; At 10 EMA,Tight range; At 10 EMA,Ready,619.0,602.7,2.6,83,614.3,3.9,58.0,5.9,4.3,2.5,6.2,0.28,45,4.9
-MAZDA,Capital Goods,63.4,60.8,B,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up,Triggered today,293.5,278.0,5.3,77,290.1,5.4,42.0,15.5,12.0,3.9,3.3,0.56,17,1.1
-GOODLUCK,Steel,63.3,66.8,A,At 20 EMA; Volume dry-up,At 20 EMA; Volume dry-up,Ready,530.0,520.0,1.9,80,521.85,3.5,37.0,15.1,4.9,-0.7,-1.8,0.36,31,14.6
-PERMAGN,Electricals & Power Equipment,63.3,63.5,B,Flag after big move; Narrowest in 7,Flag after big move; Narrowest in 7,Ready,1350.0,1299.1,3.8,92,1324.5,8.4,94.0,15.3,29.7,5.9,11.9,1.45,4,3.0
-SBIN,PSU Banks,63.3,56.1,B,Tight range; Inside day; Narrowest in 7; At 10 EMA,Tight range; Inside day; Narrowest in 7; At 10 EMA,Ready,1148.3,1135.0,1.2,71,1135.7,2.4,26.0,3.9,3.7,0.7,3.7,0.75,5,1744.1
-STEELCAS,Steel,63.0,64.5,B,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,369.5,355.0,3.9,86,357.95,4.9,27.0,10.3,6.7,-1.2,-1.3,0.65,7,2.6
-POONAWALLA,NBFC,63.0,68.6,A,Flag after big move; At 10 EMA; Turning up off EMA,Flag after big move; At 10 EMA; Turning up off EMA,Triggered today,522.0,501.2,4.0,74,520.8,3.4,35.0,2.2,8.6,3.2,5.7,0.5,4,76.2
-RAYMOND,Capital Goods,62.8,53.0,C,Flag after big move; Inside day; Volume dry-up,Flag after big move; Inside day; Volume dry-up,Building,1329.0,1265.0,4.8,99,1324.0,5.0,119.0,1.1,14.6,7.4,10.8,0.16,38,58.7
-OPTIEMUS,Electronics & Computer Distribution,62.6,56.4,B,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,763.0,745.0,2.4,92,751.65,5.7,72.0,18.7,12.0,-2.0,-2.6,0.28,38,19.9
-ARHAM,Electronics Manufacturing,62.5,62.8,B,Tight range; At 10 EMA; At 20 EMA,Tight range; At 10 EMA; At 20 EMA,Ready,223.24,215.13,3.6,86,217.71,5.4,26.0,6.8,7.5,2.1,2.1,1.4,17,2.7
-DHAMPURSUG,Sugar,62.5,46.2,C,Flag after big move; Inside day,Flag after big move; Inside day,Extended,206.71,191.3,7.5,88,202.16,5.8,48.0,8.0,30.9,12.1,15.3,2.45,32,8.7
-KABRAEXTRU,Capital Goods,62.4,52.4,C,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,735.0,715.5,2.7,99,726.6,4.7,83.0,18.2,6.9,0.7,0.3,0.18,43,2.5
-ASTRAMICRO,Defence,62.0,48.9,C,Turning up off EMA,Turning up off EMA,Building,1794.4,1732.6,3.4,88,1762.0,3.9,25.0,4.0,12.4,4.9,6.3,0.91,12,43.3
-NGLFINE,Pharma,61.8,54.3,C,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Ready,2827.2,2773.88,1.9,87,2807.4,4.7,30.0,13.6,7.1,0.2,0.1,0.57,37,1.3
-KTKBANK,Private Banks,60.9,51.4,C,Inside day; At 50 EMA,Inside day; At 50 EMA,Building,332.0,324.3,2.3,84,327.8,3.4,29.0,11.6,7.6,-2.5,-2.3,0.84,9,60.3
-GESHIP,Shipping,60.4,55.4,B,Turning up off EMA,Turning up off EMA,Triggered today,1631.0,1551.0,4.9,83,1627.3,3.5,21.0,1.2,6.6,4.7,5.9,0.81,22,94.1
-SKYGOLD,Jewellery,60.2,50.5,C,Flag after big move; At 20 EMA; At 50 EMA,Flag after big move; At 20 EMA; At 50 EMA,Triggered today,940.45,876.3,6.8,97,926.6,5.9,48.0,14.5,18.9,4.9,2.8,1.22,28,108.2
-JAYBARMARU,Auto Ancillaries,59.8,51.5,C,Tight range; At 10 EMA; Turning up off EMA,Tight range; At 10 EMA; Turning up off EMA,Triggered today,135.4,128.5,5.1,78,132.8,4.9,28.0,4.0,8.0,3.7,5.4,2.33,36,13.6
-ISGEC,Capital Goods,59.5,54.3,C,At 10 EMA; At 20 EMA,At 10 EMA; At 20 EMA,Ready,1037.0,993.1,4.2,78,1007.6,3.2,23.0,3.5,5.1,-0.1,2.0,0.9,3,4.1
-SUNTV,Broadcasting,59.3,53.5,C,Inside day; At 10 EMA; At 20 EMA; Volume dry-up,Inside day; At 10 EMA; At 20 EMA; Volume dry-up,Ready,659.0,640.8,2.8,85,651.05,4.7,26.0,8.8,13.7,-0.1,1.1,0.83,7,30.3
-DPABHUSHAN,Jewellery,59.0,50.5,C,At 20 EMA; At 50 EMA; Overhead supply; Still deep,At 20 EMA; At 50 EMA; Overhead supply; Still deep,Building,1899.9,1821.1,4.1,91,1882.3,5.2,93.0,24.6,9.5,1.6,-0.4,0.18,32,2.9
-FRONTSP,Metal Fabrication,58.7,52.9,C,Flag after big move; Inside day; Narrowest in 7,Flag after big move; Inside day; Narrowest in 7,Building,1541.9,1508.2,2.2,78,1539.8,5.5,40.0,7.9,16.9,6.4,8.4,1.74,12,3.1
-ABCAPITAL,Financial Conglomerates,58.2,55.5,B,Inside day; At 10 EMA,Inside day; At 10 EMA,Ready,427.0,416.95,2.4,73,421.0,2.7,28.0,1.5,5.8,1.2,3.3,1.49,4,100.2
-OMAXAUTO,Auto Ancillaries,57.9,44.7,C,Flag after big move; Inside day,Flag after big move; Inside day,Extended,224.69,218.16,2.9,91,219.61,5.3,51.0,9.5,30.9,8.1,9.2,1.38,33,1.1
-OMNI,Capital Goods,57.7,53.7,C,Flag after big move; At 50 EMA; Volume dry-up,Flag after big move; At 50 EMA; Volume dry-up,Triggered today,600.3,571.75,4.8,71,593.35,4.7,43.0,19.8,22.6,6.9,4.2,0.14,22,7.9
-GCSL,Capital Markets,57.7,40.8,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Ready,861.9,853.35,1.0,98,855.0,2.0,25.0,1.2,2.6,1.5,4.3,0.74,3,20.2
-PNBHOUSING,Housing Finance,57.5,58.6,B,Inside day; Narrowest in 7; At 10 EMA,Inside day; Narrowest in 7; At 10 EMA,Ready,1190.0,1162.2,2.3,73,1179.6,2.9,16.0,3.8,5.5,1.5,2.8,0.89,4,71.2
-CUB,Private Banks,57.5,50.5,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,235.19,225.45,4.1,70,230.0,3.8,23.0,9.4,10.7,-2.0,-0.9,1.29,5,76.7
-WESTLIFE,QSR & Restaurants,57.5,59.3,B,Inside day; Narrowest in 7; At 50 EMA; Volume dry-up,Inside day; Narrowest in 7; At 50 EMA; Volume dry-up,Building,634.0,612.1,3.5,78,614.6,4.2,41.0,15.1,13.0,-3.5,-3.4,0.36,7,10.9
-MODIS,Real Estate,57.4,43.6,C,At 10 EMA,At 10 EMA,Ready,464.8,451.6,2.8,82,456.0,4.7,33.0,5.0,9.1,1.0,3.5,0.78,2,2.1
-TBZ,Jewellery,57.3,45.4,C,At 20 EMA; At 50 EMA; Still deep,At 20 EMA; At 50 EMA; Still deep,Building,575.0,543.1,5.5,99,573.2,5.6,96.0,27.4,18.9,1.2,-1.9,0.13,29,5.6
-PAYTM,Software,56.9,53.3,C,At 10 EMA; At 20 EMA,At 10 EMA; At 20 EMA,Ready,1849.6,1793.3,3.0,88,1816.0,3.7,26.0,7.3,8.0,1.4,2.0,1.48,11,514.0
-ARFIN,Metals & Mining,56.5,56.4,B,Flag after big move; At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA; Volume dry-up,Flag after big move; At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA; Volume dry-up,Triggered today,97.7,93.4,4.4,85,97.04,4.2,41.0,14.8,7.5,3.0,3.2,0.78,35,13.7
-CYIENT,Conglomerates,56.4,53.0,C,Turning up off EMA; Volume dry-up,Turning up off EMA; Volume dry-up,Extended,1244.0,1196.2,3.8,77,1239.7,3.5,24.0,2.9,9.6,6.3,7.9,0.35,25,36.3
-AUROPHARMA,Pharma,56.3,46.4,C,Tight range; Inside day; At 10 EMA,Tight range; Inside day; At 10 EMA,Ready,1852.2,1805.8,2.5,85,1852.1,2.4,20.0,0.4,3.9,1.8,3.3,1.25,13,230.0
-SATIN,NBFC,55.7,55.2,B,Inside day,Inside day,Building,243.21,236.51,2.8,81,239.3,3.4,37.0,12.5,12.3,-4.4,-4.4,0.4,11,5.9
-DELTACORP,Resorts & Casinos,55.0,47.8,C,Flag after big move; Inside day; At 10 EMA; At 20 EMA,Flag after big move; Inside day; At 10 EMA; At 20 EMA,Ready,85.43,78.23,8.4,82,80.12,6.3,72.0,9.6,20.9,2.8,3.1,0.53,38,20.5
-BIL,Footwear & Accessories,54.6,52.4,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,1093.6,986.66,9.8,82,1033.5,6.5,29.0,14.7,14.9,0.5,-0.3,2.05,11,2.3
-MARINE,Electricals & Power Equipment,54.6,50.4,C,Flag after big move; Inside day; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Flag after big move; Inside day; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Ready,430.4,415.8,3.4,91,423.8,6.2,39.0,13.7,13.2,1.1,1.2,0.59,37,36.6
-BBOX,Software,54.6,50.5,C,Flag after big move; Turning up off EMA,Flag after big move; Turning up off EMA,Triggered today,944.0,881.0,6.7,86,935.25,4.8,34.0,1.8,12.4,6.1,7.5,0.94,32,51.4
-COFORGE,IT Services,54.5,51.2,C,Inside day; At 10 EMA; At 20 EMA,Inside day; At 10 EMA; At 20 EMA,Ready,2097.3,2040.0,2.7,77,2082.0,3.7,21.0,4.7,12.3,0.8,1.7,4.48,4,476.7
-LOKESHMACH,Capital Goods,53.5,40.2,C,At 50 EMA; Still deep; Wide red candles,At 50 EMA; Still deep; Wide red candles,Building,380.2,366.1,3.7,94,374.75,6.2,65.0,23.2,10.1,3.3,2.2,0.59,36,1.6
-HILINFRA,Infrastructure Operations,53.4,41.0,C,Inside day; Narrowest in 7; At 10 EMA; Volume dry-up,Inside day; Narrowest in 7; At 10 EMA; Volume dry-up,Ready,87.0,85.15,2.1,96,86.19,5.3,76.0,2.1,7.2,2.6,9.0,0.41,1,1.8
-ONWARDTEC,IT Services,53.2,48.9,C,At 20 EMA; Still deep,At 20 EMA; Still deep,Building,337.0,320.0,5.0,78,334.15,5.8,80.0,32.6,15.4,0.0,-3.3,0.39,29,1.1
-SHRINGARMS,Jewellery,52.6,44.4,C,At 20 EMA; At 50 EMA; Overhead supply; Still deep,At 20 EMA; At 50 EMA; Overhead supply; Still deep,Building,268.55,256.55,4.5,79,264.45,6.3,64.0,21.2,17.0,1.9,-1.1,0.24,29,18.4
-BHAGERIA,Specialty Chemicals,52.3,40.9,C,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,351.2,342.44,2.5,97,348.55,6.2,108.0,16.2,13.8,0.7,-0.9,0.88,40,3.5
-WELSPUNLIV,Textiles,52.1,30.2,C,At 10 EMA,At 10 EMA,Ready,293.15,277.5,5.3,97,283.0,5.3,44.0,3.7,10.9,3.4,7.9,0.8,1,146.4
-KARURVYSYA,Private Banks,52.0,39.3,C,Inside day; Narrowest in 7; At 50 EMA,Inside day; Narrowest in 7; At 50 EMA,Building,359.7,352.1,2.1,79,353.8,3.5,24.0,11.1,10.0,-4.1,-4.0,1.13,9,121.2
-SEDEMAC,Auto Ancillaries,51.9,35.8,C,Flag after big move; Turning up off EMA,Flag after big move; Turning up off EMA,Extended,3497.9,3378.2,3.4,90,3482.0,3.7,31.0,4.6,10.9,7.2,9.1,0.54,39,24.3
-BANKINDIA,PSU Banks,51.5,37.5,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Building,167.21,163.63,2.1,73,165.2,3.2,37.0,2.2,6.7,3.2,7.0,1.39,2,189.1
-RAYMONDREL,Real Estate,51.4,36.0,C,Narrowest in 7; Volume dry-up,Narrowest in 7; Volume dry-up,Ready,665.0,646.15,2.8,77,649.95,4.4,48.0,12.4,12.1,3.7,6.1,0.42,44,22.3
-ADANIPORTS,Shipping,51.1,45.1,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,1884.8,1845.6,2.1,70,1867.6,2.3,18.0,5.6,5.4,-1.3,-0.9,0.86,13,457.6
-JASH,Capital Goods,51.0,42.8,C,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,537.0,525.75,2.1,73,531.0,4.4,36.0,14.3,7.6,0.8,0.5,0.25,41,5.1
-COMSYN,Packaging & Containers,50.9,37.1,C,Tight range; Inside day; Narrowest in 7; At 10 EMA; Volume dry-up,Tight range; Inside day; Narrowest in 7; At 10 EMA; Volume dry-up,Ready,272.8,265.35,2.7,92,269.8,6.4,54.0,14.5,9.8,1.3,4.3,0.9,48,11.3
-YUKEN,Capital Goods,50.8,38.5,C,Flag after big move; At 20 EMA; At 50 EMA,Flag after big move; At 20 EMA; At 50 EMA,Ready,1109.9,1057.0,4.8,86,1096.9,6.1,45.0,17.8,19.7,4.5,3.4,0.47,38,1.1
-ASKAUTOLTD,Auto Ancillaries,50.5,36.7,C,Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,641.95,628.0,2.2,80,634.35,4.1,14.0,6.5,6.5,0.5,1.5,0.65,46,8.5
-BHEL,Capital Goods,50.2,39.8,C,Turning up off EMA,Turning up off EMA,Triggered today,448.0,431.6,3.7,79,446.35,3.2,15.0,3.8,9.5,4.1,5.0,1.07,32,365.1
-YATHARTH,Hospitals,50.0,35.4,C,At 10 EMA; Volume dry-up,At 10 EMA; Volume dry-up,Ready,1122.9,1093.4,2.6,86,1110.0,3.7,44.0,6.2,7.9,2.2,4.3,0.45,49,21.4
-BELRISE,Auto Ancillaries,50.0,36.0,C,Tight range,Tight range,Ready,249.9,242.67,2.9,80,245.15,3.4,14.0,3.6,5.7,2.7,5.2,1.3,43,68.5
-TVSMOTOR,Automobiles,49.7,43.9,C,At 50 EMA,At 50 EMA,Building,4569.3,4389.55,3.9,75,4371.0,2.6,24.0,5.7,7.7,-3.0,-1.8,1.26,13,308.9
-THOMASCOOK,Travel Services,49.6,42.6,C,Flag after big move; At 10 EMA; Overhead supply,Flag after big move; At 10 EMA; Overhead supply,Building,131.8,125.0,5.2,72,130.96,6.5,82.0,15.5,26.0,5.0,12.0,0.97,4,19.0
-FILATEX,Textiles,49.6,26.0,C,Inside day,Inside day,Building,121.0,111.21,8.1,98,119.03,6.5,45.0,2.3,13.3,7.4,11.5,1.32,1,27.0
-KINGFA,Specialty Chemicals,49.4,41.0,C,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,6413.0,6279.0,2.1,82,6303.0,2.6,23.0,9.9,5.8,0.4,-0.3,0.63,36,2.6
-LUMAXTECH,Auto Ancillaries,48.9,30.8,C,Inside day; At 10 EMA,Inside day; At 10 EMA,Ready,2500.0,2394.0,4.2,91,2429.2,4.9,48.0,4.3,9.8,2.6,5.9,0.63,1,26.2
-KISSHT,NBFC,48.8,44.9,C,Flag after big move; At 20 EMA,Flag after big move; At 20 EMA,Ready,343.95,332.85,3.2,80,342.2,5.1,36.0,11.8,7.5,1.8,1.5,0.59,39,27.3
-SGMART,Industrial Distribution,48.8,34.3,C,At 50 EMA; Still deep,At 50 EMA; Still deep,Building,894.65,837.2,6.4,95,868.25,7.6,71.0,30.8,31.3,-5.6,-4.9,7.28,5,53.1
-HMAAGRO,FMCG Foods,48.3,33.0,C,Inside day,Inside day,Ready,43.8,39.72,9.3,96,40.99,9.8,113.0,16.3,27.5,7.6,20.5,5.06,2,11.0
-FREDUN,Pharma,48.3,37.5,C,At 10 EMA,At 10 EMA,Ready,1748.9,1679.9,3.9,74,1721.5,5.0,33.0,1.8,8.0,3.4,7.1,0.74,2,12.5
-SUDEEPPHRM,Pharma,48.2,32.1,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Ready,1319.8,1290.0,2.3,91,1312.6,4.9,72.0,4.7,11.5,4.1,7.7,0.73,57,19.5
-CYIENTDLM,Defence,48.2,25.8,C,At 50 EMA; Still deep,At 50 EMA; Still deep,Building,851.0,813.1,4.5,94,845.05,5.1,33.0,20.4,15.0,4.7,4.4,0.85,32,16.1
-AXISCADES,Infra & Construction,47.8,42.8,C,Flag after big move; At 50 EMA,Flag after big move; At 50 EMA,Ready,1929.0,1877.1,2.7,76,1891.4,4.3,52.0,19.9,11.3,0.6,0.2,0.61,39,24.9
-HALDYNGL,Packaging & Containers,47.4,37.0,C,Turning up off EMA; Breakout today,Turning up off EMA; Breakout today,Extended,165.0,157.0,4.8,75,164.16,6.0,22.0,1.1,19.9,10.4,14.4,2.34,31,2.3
-WELCORP,Steel,47.4,37.4,C,At 50 EMA,At 50 EMA,Ready,2368.8,2296.6,3.0,96,2361.8,4.7,57.0,18.6,13.0,4.3,3.5,0.41,42,199.4
-MOLBIO,Medical Devices,47.0,34.1,C,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,1492.0,1458.09,2.3,87,1472.6,5.7,82.0,12.7,10.9,0.5,2.2,0.3,53,63.1
-PGIL,Textiles,46.6,22.3,C,Inside day,Inside day,Ready,1539.7,1485.8,3.5,95,1522.2,5.6,32.0,1.2,10.7,5.1,8.8,1.35,1,32.3
-PETRONET,Oil & Gas,46.6,41.3,C,At 10 EMA,At 10 EMA,Ready,335.3,329.0,1.9,76,332.4,2.2,20.0,1.2,4.4,1.4,3.2,1.18,12,87.8
-DIFFNKG,Capital Goods,46.4,33.0,C,Tight range; At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA; Volume dry-up,Tight range; At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA; Volume dry-up,Triggered today,444.9,429.1,3.6,82,439.75,4.2,46.0,15.4,6.3,2.1,2.7,0.21,58,2.3
-KAPSTON,Specialty Business Services,46.4,28.9,C,Turning up off EMA; Volume dry-up,Turning up off EMA; Volume dry-up,Extended,574.0,558.0,2.8,96,572.5,3.0,24.0,7.1,8.5,5.0,6.2,0.55,44,1.8
-QPOWER,Electricals & Power Equipment,46.3,37.1,C,Flag after big move; Turning up off EMA,Flag after big move; Turning up off EMA,Triggered today,1642.1,1580.1,3.8,93,1626.8,5.0,33.0,3.2,14.3,6.0,7.8,1.01,38,49.8
-JLHL,Hospitals,46.3,32.9,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Building,340.0,329.75,3.0,76,337.25,6.0,53.0,5.7,22.3,7.3,12.4,4.88,2,2.9
-GHCLTEXTIL,Textiles,45.9,21.9,C,Inside day; Breakout today,Inside day; Breakout today,Building,159.6,153.93,3.6,93,154.9,5.3,46.0,5.8,16.9,6.0,10.7,1.8,1,8.0
-TATVA,Specialty Chemicals,45.8,38.0,C,At 50 EMA; Still deep,At 50 EMA; Still deep,Building,1690.2,1597.75,5.5,74,1663.2,3.6,39.0,21.3,9.9,2.8,1.6,0.61,28,6.7
-HLEGLAS,Capital Goods,45.7,34.1,C,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Triggered today,411.7,391.2,5.0,75,410.95,4.2,59.0,15.0,8.9,1.9,0.6,0.32,47,3.5
-SANSERA,Auto Ancillaries,45.5,23.4,C,Inside day,Inside day,Building,4984.0,4814.2,3.4,98,4966.2,4.2,29.0,0.8,9.7,4.5,7.2,0.71,1,85.4
-GNA,Auto Ancillaries,45.1,25.6,C,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Triggered today,550.4,518.3,5.8,89,547.65,3.9,29.0,15.5,8.3,1.9,0.5,0.48,45,8.2
-SHADOWFAX,Logistics,45.1,26.1,C,Inside day; At 10 EMA; At 20 EMA,Inside day; At 10 EMA; At 20 EMA,Ready,315.45,303.0,3.9,92,313.15,4.4,22.0,1.8,6.2,2.2,4.3,1.24,1,101.3
-MAHABANK,PSU Banks,45.1,22.8,C,Breakout today,Breakout today,Building,101.42,97.8,3.6,88,99.72,3.2,39.0,1.7,8.1,3.4,7.1,1.15,0,202.6
-TIRUPATIFL,Metal Fabrication,45.1,27.0,C,Narrowest in 7; At 10 EMA,Narrowest in 7; At 10 EMA,Ready,75.4,73.0,3.2,94,73.74,6.4,32.0,10.3,15.9,2.3,4.6,0.93,45,2.4
-SPORTKING,Textiles,45.0,19.5,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Extended,266.5,256.95,3.6,96,263.75,5.6,49.0,3.2,20.0,10.1,16.1,2.3,1,12.3
-WELENT,Infra & Construction,44.9,36.8,C,Tight range; Inside day; Narrowest in 7; At 10 EMA; Volume dry-up,Tight range; Inside day; Narrowest in 7; At 10 EMA; Volume dry-up,Ready,716.0,704.25,1.6,81,713.2,4.1,51.0,15.3,5.8,2.5,3.2,0.3,48,12.2
-RBLBANK,Private Banks,44.9,30.8,C,Tight range; At 10 EMA; At 20 EMA; At 50 EMA,Tight range; At 10 EMA; At 20 EMA; At 50 EMA,Ready,395.25,387.8,1.9,71,394.0,2.9,15.0,8.3,4.4,1.0,2.0,1.46,46,110.9
-UTTAMSUGAR,Sugar,44.8,17.2,C,Inside day,Inside day,Building,404.35,375.2,7.2,94,398.7,5.5,34.0,1.6,18.3,6.6,9.2,1.4,1,8.1
-SCPL,FMCG Foods,44.8,26.9,C,Breakout today,Breakout today,Building,758.05,714.2,5.8,98,739.0,5.5,41.0,2.5,8.8,5.9,10.4,3.45,0,1.0
-MCX,Exchanges & Depositories,44.6,19.0,C,Inside day,Inside day,Building,4097.5,3969.3,3.1,93,3990.0,4.1,37.0,2.7,18.0,5.1,8.9,1.41,1,935.3
-GMMPFAUDLR,Capital Goods,44.5,27.3,C,Turning up off EMA,Turning up off EMA,Extended,1448.0,1325.86,8.4,91,1424.0,5.6,62.0,7.1,24.3,13.1,14.6,0.57,48,19.3
-RGL,Jewellery,44.4,31.4,C,At 50 EMA,At 50 EMA,Triggered today,154.6,141.1,8.7,80,150.94,5.9,61.0,13.2,14.4,4.3,3.2,0.21,46,4.8
-SHALPAINTS,Specialty Chemicals,44.3,28.6,C,Narrowest in 7; Breakout today,Narrowest in 7; Breakout today,Building,118.02,114.5,3.0,97,114.59,6.3,55.0,2.9,11.0,8.8,16.5,7.08,0,3.9
-RACLGEAR,Auto Ancillaries,44.2,24.5,C,Turning up off EMA,Turning up off EMA,Extended,1781.8,1688.7,5.2,88,1754.1,4.4,45.0,9.0,16.5,7.9,11.6,0.31,50,4.3
-DHOOTTRANS,Auto Ancillaries,44.2,29.1,C,Turning up off EMA; Volume dry-up,Turning up off EMA; Volume dry-up,Ready,1717.4,1666.6,3.0,73,1687.3,5.0,53.0,2.8,13.3,4.3,5.8,0.14,52,75.8
-ARTEMISMED,Unclassified,44.0,34.3,C,At 10 EMA; Volume dry-up,At 10 EMA; Volume dry-up,Ready,342.15,329.0,3.8,71,329.9,4.0,24.0,12.9,11.1,0.6,2.0,0.28,44,5.3
-CHEMPLASTS,Chemicals,44.0,36.5,C,At 10 EMA; Volume dry-up,At 10 EMA; Volume dry-up,Ready,264.0,254.55,3.6,76,261.05,6.0,47.0,1.1,8.8,4.3,9.0,0.34,0,7.5
-PHOENIXLTD,Real Estate,43.8,22.8,C,At 10 EMA; Episodic pivot,At 10 EMA; Episodic pivot,Ready,2564.7,2416.33,5.8,82,2247.3,3.9,39.0,12.4,16.0,-0.3,2.2,1.99,0,130.7
-PARAS,Defence,43.6,19.1,C,Turning up off EMA; Breakout today,Turning up off EMA; Breakout today,Extended,1461.9,1395.0,4.6,93,1430.5,3.7,32.0,8.5,18.4,8.8,10.6,0.51,56,48.8
-ACUTAAS,Specialty Chemicals,43.4,27.9,C,Inside day; Narrowest in 7; At 10 EMA,Inside day; Narrowest in 7; At 10 EMA,Ready,4144.0,4048.0,2.3,95,4115.0,3.8,35.0,1.2,9.4,2.5,5.0,0.81,1,165.7
-SHREEJISPG,Shipping,43.4,24.7,C,Inside day,Inside day,Ready,930.65,921.32,1.0,98,924.45,2.5,28.0,2.2,4.5,1.3,3.3,0.71,1,61.9
-DALMIASUG,Sugar,43.4,16.8,C,Breakout today,Breakout today,Triggered today,514.9,486.05,5.6,88,507.95,5.5,32.0,1.3,19.3,7.2,9.1,1.13,0,9.9
-GREAVESCOT,Capital Goods,43.0,23.1,C,Breakout today,Breakout today,Extended,365.0,331.4,9.2,97,355.7,6.4,113.0,2.5,36.5,18.0,31.7,3.64,0,88.2
-JSWINFRA,Shipping,42.9,30.4,C,Narrowest in 7; At 10 EMA; At 20 EMA,Narrowest in 7; At 10 EMA; At 20 EMA,Ready,358.05,349.25,2.5,77,353.1,3.1,18.0,6.0,5.4,0.6,2.1,0.62,47,61.5
-NRBBEARING,Auto Ancillaries,42.9,23.1,C,At 50 EMA,At 50 EMA,Extended,494.0,466.8,5.5,86,482.05,4.5,27.0,13.9,19.2,7.9,7.9,0.49,43,11.2
-LAURUSLABS,Pharma,42.9,22.1,C,At 10 EMA,At 10 EMA,Ready,2599.9,2458.45,5.4,97,2519.3,3.6,34.0,3.1,9.6,2.8,5.8,1.27,0,635.2
-NITINSPIN,Textiles,42.8,16.9,C,Breakout today,Breakout today,Triggered today,752.95,716.6,4.8,94,736.05,3.6,27.0,2.2,11.5,5.2,7.6,1.03,0,6.8
-VSSL,Steel,42.7,34.7,C,Tight range; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Tight range; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Ready,373.05,365.2,2.1,81,371.75,3.5,41.0,13.2,4.9,-0.2,0.3,0.26,50,2.8
-VARROC,Auto Ancillaries,42.6,25.7,C,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,814.3,802.09,1.5,76,808.15,3.8,15.0,11.4,6.5,0.7,0.5,0.46,47,12.4
-QUESS,Staffing & Employment Services,42.6,28.2,C,At 20 EMA; Volume dry-up,At 20 EMA; Volume dry-up,Ready,328.5,319.8,2.6,84,325.7,4.6,32.0,15.1,7.5,-1.1,-1.5,0.26,59,4.5
-AERONEU,Packaging & Containers,42.6,29.5,C,Inside day; At 10 EMA,Inside day; At 10 EMA,Ready,96.5,93.4,3.2,75,95.69,4.3,48.0,1.3,10.0,3.6,8.0,0.97,1,1.1
-ACMESOLAR,Renewables,42.2,30.0,C,At 10 EMA,At 10 EMA,Ready,436.6,423.05,3.1,90,433.4,3.1,32.0,9.1,7.5,3.1,4.1,0.41,47,29.5
-MEESHO,Internet & E-commerce,42.1,22.5,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Ready,266.45,260.0,2.4,89,263.6,3.8,32.0,4.3,10.7,3.0,5.7,2.59,1,438.0
-ITDC,Hotels,42.0,26.0,C,Inside day; At 10 EMA; Volume dry-up,Inside day; At 10 EMA; Volume dry-up,Ready,681.4,667.5,2.0,70,671.4,3.5,17.0,8.9,6.4,1.2,2.3,0.73,54,3.7
-KRISHANA,Fertilisers & Agrochem,42.0,28.1,C,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Ready,247.0,240.13,2.8,97,245.95,4.1,34.0,4.2,7.2,0.9,2.8,1.01,1,23.1
-DLF,Real Estate,41.8,20.4,C,At 10 EMA,At 10 EMA,Ready,812.6,797.85,1.8,80,804.95,2.4,26.0,1.4,4.4,1.8,4.9,1.06,1,248.7
-ANGELONE,Capital Markets,41.8,20.6,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Building,394.0,382.25,3.0,84,385.05,4.5,45.0,3.0,17.2,6.6,11.3,1.94,1,303.6
-IDFCFIRSTB,Private Banks,41.6,26.0,C,Tight range; Inside day,Tight range; Inside day,Ready,88.97,87.26,1.9,70,87.91,2.6,9.0,1.9,3.4,2.3,5.4,1.32,46,197.3
-SYRMA,Electronics Manufacturing,41.5,29.0,C,Flag after big move,Flag after big move,Extended,1625.0,1577.0,3.0,91,1616.0,3.8,31.0,11.3,13.9,5.7,6.1,0.62,40,163.6
-INDNIPPON,Auto Ancillaries,41.3,22.2,C,At 50 EMA; Still deep,At 50 EMA; Still deep,Building,1179.8,1140.0,3.4,81,1155.0,4.1,51.0,26.2,4.9,0.2,-0.3,0.3,54,2.0
-J&KBANK,Private Banks,41.1,24.1,C,At 10 EMA,At 10 EMA,Ready,159.9,152.04,4.9,74,153.19,4.0,53.0,10.0,16.0,1.0,5.7,2.47,1,44.6
-IGIL,Other Precious Metals & Mining,40.7,23.6,C,Breakout today,Breakout today,Building,489.4,467.15,4.5,89,470.95,4.3,55.0,3.8,18.4,6.3,10.1,1.48,0,45.1
-KSHINTL,Electricals & Power Equipment,40.7,34.3,C,Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Ready,1028.1,999.0,2.8,74,1013.7,4.9,47.0,15.4,6.2,-0.4,0.2,0.68,55,16.0
-CENTUM,Electronics Manufacturing,40.6,28.7,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Triggered today,4175.6,4019.7,3.7,87,4160.0,4.6,54.0,16.8,9.9,1.1,0.2,0.77,46,28.5
-ARVIND,Textiles,40.6,20.2,C,At 50 EMA,At 50 EMA,Ready,525.6,513.1,2.4,72,516.8,2.8,20.0,14.9,6.6,-0.1,0.4,0.79,55,17.9
-SHARDAMOTR,Auto Ancillaries,40.6,19.9,C,Breakout today,Breakout today,Extended,1149.0,1065.32,7.3,85,1140.7,4.9,45.0,0.7,19.1,12.9,18.1,1.22,0,8.9
-DYNAMATECH,Auto Ancillaries,40.5,18.2,C,Inside day,Inside day,Extended,14740.0,14492.0,1.7,90,14688.0,4.2,31.0,1.6,15.0,6.5,9.3,0.83,1,16.3
-THOMASCOTT,Textiles,40.4,20.0,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Building,347.45,331.6,4.6,72,342.2,7.1,55.0,4.9,34.8,10.6,14.7,3.05,1,1.1
-BEML,Defence,40.2,16.6,C,Inside day,Inside day,Extended,2409.0,2330.8,3.2,84,2388.4,4.7,35.0,2.3,22.4,9.1,12.8,4.79,1,47.5
-RKFORGE,Railways,40.2,22.3,C,Breakout today,Breakout today,Triggered today,818.45,784.9,4.1,86,809.3,3.8,43.0,1.1,11.3,4.6,7.4,0.99,0,62.7
-PANAMAPET,Oil & Gas,40.2,29.0,C,At 50 EMA,At 50 EMA,Building,462.05,450.0,2.6,84,451.85,3.1,26.0,18.1,14.3,3.9,2.9,0.69,37,5.2
-GLENMARK,Pharma,40.0,20.6,C,Breakout today,Breakout today,Extended,2926.0,2789.0,4.7,87,2915.0,3.3,39.0,0.4,10.0,6.3,10.0,1.07,0,193.3
-AEGISVOPAK,Oil & Gas Equipment & Services,40.0,24.8,C,Turning up off EMA; Volume dry-up,Turning up off EMA; Volume dry-up,Triggered today,303.0,286.55,5.4,82,301.15,4.7,24.0,6.2,10.6,6.2,9.1,0.7,48,13.7
-INDGN,Health Information Services,40.0,24.8,C,Narrowest in 7; At 10 EMA,Narrowest in 7; At 10 EMA,Ready,675.0,663.25,1.7,82,668.8,3.0,21.0,1.5,5.0,1.6,3.6,1.3,1,30.6
-PDSL,Specialty Business Services,39.9,22.4,C,Inside day,Inside day,Building,472.6,451.0,4.6,85,459.4,4.8,52.0,5.7,19.7,6.9,11.7,3.83,1,11.5
-ETERNAL,Internet & E-commerce,39.6,20.3,C,At 10 EMA,At 10 EMA,Ready,382.0,372.3,2.5,84,373.6,2.7,27.0,2.2,5.9,1.2,3.1,1.04,0,786.7
-IDEAFORGE,Defence,39.6,16.3,C,Narrowest in 7; Breakout today,Narrowest in 7; Breakout today,Extended,847.9,821.6,3.1,82,838.55,4.8,37.0,1.1,21.1,10.9,15.0,2.15,0,19.9
-SAMBHV,Steel,39.6,26.0,C,Inside day; Narrowest in 7; Volume dry-up,Inside day; Narrowest in 7; Volume dry-up,Ready,178.96,175.25,2.1,94,176.16,4.6,21.0,3.2,9.6,2.6,4.6,0.35,1,22.7
-NPST,Software,39.6,29.2,C,At 10 EMA; Turning up off EMA; Volume dry-up,At 10 EMA; Turning up off EMA; Volume dry-up,Triggered today,1845.0,1770.1,4.1,80,1829.9,4.3,37.0,5.4,8.6,4.0,4.9,0.35,51,2.8
-JYOTICNC,Capital Goods,39.4,20.4,C,Breakout today,Breakout today,Triggered today,1145.0,1083.9,5.3,88,1132.7,4.3,31.0,1.1,13.2,6.0,8.1,0.74,0,53.1
-MWL,Steel,39.4,28.1,C,Inside day; At 10 EMA,Inside day; At 10 EMA,Ready,45.73,43.1,5.8,86,43.69,4.8,34.0,9.0,8.5,2.0,4.8,0.59,52,3.8
-ORCHPHARMA,Pharma,39.4,24.3,C,At 10 EMA,At 10 EMA,Ready,1032.85,958.68,7.2,72,1005.5,4.8,24.0,12.1,10.7,4.7,7.1,0.84,47,6.3
-GRAPHITE,Electricals & Power Equipment,39.2,29.9,C,Turning up off EMA,Turning up off EMA,Ready,828.5,810.8,2.1,81,813.65,3.1,37.0,6.9,6.3,2.5,3.9,0.51,55,54.2
-MOTHERSON,Auto Ancillaries,38.9,19.4,C,Inside day; At 10 EMA; At 20 EMA,Inside day; At 10 EMA; At 20 EMA,Ready,172.29,166.22,3.5,78,166.22,3.8,17.0,3.9,7.4,0.4,1.3,1.37,1,287.2
-FEDERALBNK,Private Banks,38.8,18.4,C,At 10 EMA; At 20 EMA,At 10 EMA; At 20 EMA,Ready,378.05,362.64,4.1,81,363.0,2.7,18.0,4.0,6.9,0.1,1.6,1.27,0,227.5
-ZENTEC,Defence,38.7,17.0,C,Breakout today,Breakout today,Extended,1929.8,1837.3,4.8,75,1909.3,3.2,32.0,1.1,15.6,7.5,9.8,1.59,0,45.5
-TALBROAUTO,Auto Ancillaries,38.6,18.4,C,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Triggered today,425.0,402.0,5.4,80,418.05,4.8,23.0,13.9,12.5,4.7,5.6,1.39,48,5.5
-DBOL,Farm Products,38.6,17.3,C,Breakout today,Breakout today,Extended,162.7,153.83,5.5,95,161.06,5.6,39.0,1.0,17.0,9.5,13.6,1.61,0,4.0
-DWARKESH,Sugar,38.5,14.6,C,Breakout today,Breakout today,Extended,52.5,48.47,7.7,71,51.99,5.1,31.0,1.0,26.4,12.2,15.3,2.36,0,4.1
-SHRIPISTON,Auto Ancillaries,38.5,17.4,C,At 50 EMA,At 50 EMA,Triggered today,4412.0,4238.35,3.9,83,4361.1,2.6,17.0,10.0,9.0,2.6,1.9,0.83,43,16.6
-WOCKPHARMA,Pharma,38.5,17.7,C,Breakout today,Breakout today,Extended,2465.0,2305.1,6.5,89,2445.2,4.6,39.0,0.8,20.2,10.4,14.8,1.68,0,164.3
-KRISHNADEF,Capital Goods,38.5,17.8,C,Breakout today,Breakout today,Extended,1434.0,1317.01,8.2,92,1426.4,5.4,37.0,0.5,23.7,11.0,13.4,0.87,0,13.7
-MTARTECH,Capital Goods,37.8,16.4,C,Episodic pivot,Episodic pivot,Extended,7047.5,6558.79,6.9,93,7047.5,4.6,24.0,13.9,28.1,17.0,16.0,2.11,40,113.9
-YASHO,Specialty Chemicals,37.5,19.6,C,At 50 EMA; Volume dry-up; Overhead supply,At 50 EMA; Volume dry-up; Overhead supply,Building,3677.8,3550.0,3.5,92,3639.5,4.6,18.0,18.6,9.8,3.3,3.0,1.25,37,6.6
-BLSE,Specialty Business Services,37.3,20.8,C,At 50 EMA,At 50 EMA,Ready,154.1,150.0,2.7,77,151.04,3.3,13.0,11.1,8.7,1.5,1.7,0.66,47,3.5
-RADICO,Liquor,37.2,21.1,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,4770.0,4567.1,4.3,79,4598.0,2.8,19.0,4.4,5.7,-1.2,0.2,1.02,1,169.3
-CLEANMAX,Renewables,37.1,28.4,C,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Ready,1304.4,1247.6,4.4,70,1300.4,4.7,26.0,12.2,7.9,2.4,2.7,2.28,46,19.3
-VADILALIND,FMCG Foods,37.0,19.0,C,Breakout today,Breakout today,Extended,7929.0,7569.65,4.5,85,7879.5,3.0,18.0,0.7,16.1,9.5,10.4,0.25,47,3.5
-ICICIBANK,Private Banks,36.8,15.6,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Ready,1661.1,1639.8,1.3,80,1646.0,2.3,26.0,2.3,6.3,1.7,4.5,1.21,1,2538.9
-BOSCHLTD,Auto Ancillaries,36.8,13.5,C,Breakout today,Breakout today,Extended,53985.0,52505.0,2.7,87,53800.0,2.6,24.0,0.3,11.4,6.3,8.2,2.33,0,146.8
-URBANCO,Software,36.6,23.6,C,Inside day,Inside day,Building,188.42,180.9,4.0,83,182.58,4.6,50.0,3.8,16.0,4.8,8.2,1.96,1,126.1
-TIMETECHNO,Packaging & Containers,36.5,21.1,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Extended,211.6,206.3,2.5,72,211.16,4.1,39.0,0.8,11.1,6.2,10.1,1.82,1,66.6
-RATNAVEER,Steel,36.4,19.9,C,Breakout today,Breakout today,Extended,453.7,418.02,7.9,98,444.75,5.2,47.0,2.0,17.2,11.9,16.1,1.74,0,96.8
-GRANULES,Pharma,36.0,18.6,C,At 50 EMA,At 50 EMA,Ready,830.0,812.0,2.2,74,823.95,3.9,13.0,10.8,7.2,0.3,0.6,1.12,52,122.1
-SHYAMMETL,Steel,35.6,20.8,C,Breakout today; Volume dry-up,Breakout today; Volume dry-up,Triggered today,1427.0,1347.37,5.6,91,1390.2,3.7,30.0,2.6,13.2,5.5,7.8,0.57,0,39.5
-MSTCLTD,Conglomerates,35.4,19.5,C,At 10 EMA; At 20 EMA; At 50 EMA,At 10 EMA; At 20 EMA; At 50 EMA,Ready,694.0,668.25,3.7,81,672.2,5.9,41.0,16.5,15.1,1.6,2.6,1.07,56,20.7
-HAPPYFORGE,Metal Fabrication,35.2,14.4,C,At 50 EMA; Still deep,At 50 EMA; Still deep,Building,1953.0,1848.3,5.4,86,1940.0,5.2,58.0,20.8,11.0,5.4,5.5,1.44,59,39.0
-AGARWALEYE,Medical Instruments & Supplies,35.1,20.9,C,At 20 EMA,At 20 EMA,Ready,616.6,575.49,6.7,70,559.9,4.4,37.0,9.4,16.2,-1.2,1.8,3.6,1,10.7
-TDPOWERSYS,Capital Goods,35.0,15.5,C,At 50 EMA; Still deep,At 50 EMA; Still deep,Building,679.75,644.15,5.2,82,677.3,5.7,26.0,20.9,17.0,6.7,5.3,2.19,39,333.6
-AZAD,Capital Goods,34.8,16.3,C,At 50 EMA,At 50 EMA,Triggered today,2570.0,2431.0,5.4,78,2562.2,4.3,22.0,18.1,14.0,5.8,4.6,1.02,41,123.5
-HAL,Defence,34.7,10.6,C,Breakout today,Breakout today,Extended,5430.5,5245.5,3.4,76,5410.0,2.8,17.0,0.4,13.3,7.4,9.1,2.23,0,416.2
-LTTS,IT Services,34.7,20.8,C,Inside day; Volume dry-up,Inside day; Volume dry-up,Building,4424.4,4320.0,2.4,77,4403.5,2.8,25.0,1.2,7.4,3.3,5.3,0.47,1,45.8
-EIHOTEL,Hotels,34.6,14.0,C,Breakout today,Breakout today,Extended,364.7,348.8,4.4,72,358.9,3.4,30.0,1.6,10.4,6.9,10.6,1.94,0,10.1
-GVT&D,Capital Goods,34.4,17.3,C,Turning up off EMA,Turning up off EMA,Building,4518.0,4367.2,3.3,73,4455.0,3.8,21.0,7.7,12.2,3.8,5.1,0.68,55,275.0
-FINEORG,Specialty Chemicals,33.6,18.0,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Ready,5876.0,5761.0,2.0,78,5784.0,3.3,22.0,3.2,8.2,3.3,5.6,1.36,1,9.2
-BAJAJHLDNG,Asset Management,33.5,15.6,C,Breakout today,Breakout today,Extended,12899.0,12462.0,3.4,72,12649.0,3.2,29.0,1.9,13.8,6.7,9.8,2.12,0,35.8
-RSL,Steel,33.4,21.4,C,At 50 EMA,At 50 EMA,Triggered today,171.0,161.8,5.4,78,170.41,4.2,34.0,15.7,9.7,4.4,3.3,0.57,47,2.8
-AEGISLOG,Oil & Gas,33.4,17.1,C,At 50 EMA,At 50 EMA,Ready,1304.2,1260.0,3.4,89,1280.6,5.5,30.0,16.2,16.4,3.6,4.1,1.23,47,94.8
-ABB,Capital Goods,32.9,15.5,C,Turning up off EMA,Turning up off EMA,Building,7388.0,7250.0,1.9,71,7340.0,2.9,6.0,1.9,7.8,3.8,5.4,1.11,55,201.8
-ADOR,Capital Goods,32.9,14.7,C,At 50 EMA,At 50 EMA,Triggered today,1487.9,1417.35,4.7,74,1468.7,3.2,24.0,15.6,12.5,3.6,3.2,0.48,59,1.7
-ITCHOTELS,Resorts & Casinos,32.7,15.7,C,Breakout today,Breakout today,Extended,205.9,198.25,3.7,75,201.03,2.8,34.0,2.4,11.8,7.2,10.8,4.52,0,76.4
-RPGLIFE,Pharma,32.4,13.0,C,At 50 EMA; Overhead supply,At 50 EMA; Overhead supply,Building,2783.9,2703.1,2.9,74,2729.3,3.6,26.0,12.7,12.9,4.3,4.1,0.89,44,1.6
-STYLAMIND,Consumer Durables,31.7,16.5,C,At 50 EMA; Volume dry-up; Overhead supply,At 50 EMA; Volume dry-up; Overhead supply,Building,3229.6,3182.2,1.5,75,3202.2,3.1,7.0,7.1,5.2,-0.9,-0.3,0.82,57,7.1
-SHAILY,Specialty Chemicals,30.5,14.5,C,Narrowest in 7,Narrowest in 7,Building,3525.0,3430.0,2.7,74,3437.6,4.0,30.0,2.5,24.1,5.8,8.2,3.68,0,25.8
-TECHM,IT Services,30.3,13.9,C,At 10 EMA,At 10 EMA,Ready,952.45,916.04,3.8,77,924.45,2.5,13.0,2.9,6.8,1.7,3.1,0.77,0,365.8
-SUVEN,Pharma,30.2,9.3,C,At 50 EMA; Still deep,At 50 EMA; Still deep,Building,304.3,282.5,7.2,75,303.05,5.3,36.0,23.4,16.0,9.4,9.8,0.64,57,9.0
-TORNTPHARM,Pharma,29.1,8.2,C,Inside day,Inside day,Building,5176.5,5010.27,3.2,73,5070.0,2.1,16.0,2.1,8.7,3.0,5.0,2.19,1,168.1
+AMANTA,Pharma,86.5,87.0,A+,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Turning up off EMA,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Turning up off EMA,Triggered today,226.68,205.0,9.6,95,219.11,8.5,62.0,10.8,13.4,2.4,4.6,0.62,9,4.8
+CNL,Electronics & Computer Distribution,86.4,92.1,A+,Tight range; Narrowest in 7; At 20 EMA; Volume dry-up,Tight range; Narrowest in 7; At 20 EMA; Volume dry-up,Ready,1325.0,1292.71,2.4,95,1319.0,6.1,59.0,14.9,7.3,-0.9,-0.1,0.36,13,2.1
+KMCSHIL,Hospitals,86.4,90.8,A+,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Ready,195.0,186.81,4.2,89,187.93,5.5,52.0,10.6,6.0,0.3,3.8,0.34,7,6.2
+UNITEDPOLY,Textiles,86.1,85.1,A+,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,54.15,52.63,2.8,91,53.31,6.8,37.0,10.6,8.2,-0.4,0.6,0.38,8,1.0
+ALICON,Metal Fabrication,85.1,88.1,A+,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Ready,1018.35,980.1,3.8,89,987.45,6.0,44.0,11.2,8.2,-0.5,2.8,0.35,7,4.1
+AARTIDRUGS,Pharma,84.6,88.6,A+,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Ready,518.0,495.0,4.4,80,499.25,4.5,43.0,5.4,7.2,1.5,3.7,0.19,12,15.3
+SAILIFE,Diagnostics,84.0,83.9,A+,Flag after big move; Tight range; At 10 EMA; Turning up off EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; Turning up off EMA; Volume dry-up,Ready,1883.9,1844.1,2.1,95,1877.5,4.5,44.0,4.0,5.7,3.0,5.9,0.53,12,113.3
+PVRINOX,Entertainment,82.4,81.2,A+,Flag after big move; Tight range; Narrowest in 7; At 10 EMA,Flag after big move; Tight range; Narrowest in 7; At 10 EMA,Ready,1694.8,1652.8,2.5,92,1669.9,3.7,37.0,4.4,5.8,0.6,2.8,0.71,8,115.7
+APLLTD,Pharma,82.1,83.6,A+,Flag after big move; Tight range; At 10 EMA; Turning up off EMA,Flag after big move; Tight range; At 10 EMA; Turning up off EMA,Triggered today,1057.6,1028.2,2.8,84,1050.2,4.5,44.0,2.3,5.0,2.5,5.6,0.63,11,36.5
+GYFTR,Specialty Business Services,82.0,90.2,A+,Flag after big move; Tight range; At 20 EMA; Volume dry-up,Flag after big move; Tight range; At 20 EMA; Volume dry-up,Ready,219.17,213.5,2.6,80,214.22,4.4,53.0,8.4,5.9,-0.9,1.8,0.3,10,5.3
+ALEMBICLTD,Real Estate,81.7,84.2,A+,Flag after big move; Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,110.0,107.37,2.4,73,109.08,5.5,42.0,7.7,7.6,1.6,3.2,0.33,12,8.3
+SAREGAMA,Entertainment,81.6,80.9,A+,Tight range; At 20 EMA; Volume dry-up,Tight range; At 20 EMA; Volume dry-up,Ready,622.5,600.85,3.5,89,604.0,4.4,45.0,12.9,4.1,-3.1,-2.2,0.33,9,41.4
+AEROPLANE,Farm Products,81.5,81.5,A+,Flag after big move; Inside day; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Inside day; At 10 EMA; At 20 EMA; Volume dry-up,Ready,244.79,236.67,3.3,96,240.75,4.8,32.0,4.5,8.4,1.0,2.3,0.33,13,10.6
+MANAKCOAT,Metal Fabrication,80.7,81.3,A+,Flag after big move; At 10 EMA; At 20 EMA,Flag after big move; At 10 EMA; At 20 EMA,Ready,168.5,162.6,3.5,89,166.27,5.8,60.0,10.0,11.5,1.9,4.5,1.8,13,10.7
+KPL,Pharma,80.7,82.1,A+,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Ready,4187.0,4047.1,3.3,82,4094.8,5.2,33.0,4.7,4.7,-0.2,2.3,0.61,8,14.9
+KMEW,Shipping,80.3,78.7,A+,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Ready,735.5,710.6,3.4,98,727.35,5.6,32.0,6.0,8.2,2.9,4.8,0.47,10,32.1
+MMFL,Metal Fabrication,80.2,80.0,A+,Flag after big move; Inside day; At 10 EMA; Volume dry-up,Flag after big move; Inside day; At 10 EMA; Volume dry-up,Ready,676.55,645.6,4.6,91,652.85,5.9,53.0,7.1,13.6,2.6,5.2,0.4,10,9.6
+BOROLTD,Consumer Durables,80.0,88.0,A+,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Ready,323.6,312.0,3.6,82,319.7,4.4,52.0,7.9,6.9,1.0,2.7,0.2,11,6.2
+PNB,PSU Banks,79.9,76.8,A+,Flag after big move; Tight range; At 10 EMA,Flag after big move; Tight range; At 10 EMA,Ready,150.37,146.92,2.3,86,149.83,3.3,42.0,4.3,5.1,1.2,4.8,1.0,8,537.3
+AJMERA,Real Estate,79.9,80.7,A+,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Ready,160.52,154.75,3.6,76,157.65,5.9,49.0,7.1,8.5,2.4,7.5,0.59,6,7.1
+SMSPHARMA,Pharma,79.9,77.8,A+,Flag after big move; Inside day; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Inside day; At 10 EMA; At 20 EMA; Volume dry-up,Ready,499.9,490.2,1.9,92,498.65,3.9,32.0,6.8,6.8,2.2,2.6,0.41,19,12.4
+MOTILALOFS,Capital Markets,79.6,83.5,A+,Flag after big move; Tight range; Narrowest in 7; At 10 EMA,Flag after big move; Tight range; Narrowest in 7; At 10 EMA,Ready,1229.7,1207.0,1.8,83,1218.8,3.8,44.0,4.6,4.3,0.5,3.4,0.93,10,180.8
+APOLLO,Defence,79.6,76.7,A+,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; At 20 EMA,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; At 20 EMA,Ready,447.5,436.25,2.5,83,439.45,5.1,32.0,8.1,7.8,0.6,1.3,0.76,12,410.5
+SOUTHBANK,Private Banks,79.3,78.5,A+,Flag after big move; Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Flag after big move; Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Ready,58.95,57.94,1.7,89,58.27,3.1,36.0,6.9,4.7,-0.3,0.5,0.72,12,81.5
+TIPSMUSIC,Entertainment,79.3,78.2,A+,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA; Volume dry-up,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA; Volume dry-up,Ready,794.0,774.0,2.5,86,781.7,3.8,35.0,6.3,6.7,-0.3,0.1,0.36,10,26.9
+HINDOILEXP,Oil & Gas,79.1,85.7,A+,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Ready,234.0,223.0,4.7,90,223.82,6.8,65.0,6.3,11.3,2.6,9.1,0.55,9,19.5
+ATHERENERG,Automobiles,78.8,80.3,A+,Flag after big move; At 10 EMA; Volume dry-up,Flag after big move; At 10 EMA; Volume dry-up,Ready,1968.8,1910.6,3.0,98,1950.0,3.6,50.0,3.5,7.2,1.1,3.9,0.5,11,360.7
+GRWRHITECH,Specialty Chemicals,78.7,83.0,A+,Flag after big move; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,7684.0,7520.5,2.1,90,7623.0,3.8,41.0,5.7,6.8,-0.1,0.6,0.53,14,33.2
+PARAGMILK,FMCG Foods,78.3,86.1,A+,Flag after big move; At 10 EMA,Flag after big move; At 10 EMA,Ready,348.0,332.1,4.6,81,334.1,6.4,51.0,4.8,11.1,1.4,4.1,0.48,10,46.6
+UNOMINDA,Auto Ancillaries,77.0,81.4,A+,Flag after big move; Tight range; At 10 EMA,Flag after big move; Tight range; At 10 EMA,Ready,1385.0,1355.0,2.2,71,1380.0,3.4,37.0,2.1,3.3,0.7,3.4,0.68,8,131.0
+UNIMECH,Defence,76.5,67.8,A,Flag after big move; At 10 EMA,Flag after big move; At 10 EMA,Ready,1929.5,1842.7,4.5,96,1914.2,4.8,39.0,5.5,12.8,4.2,5.7,0.58,13,29.3
+VRLLOG,Trucking,75.8,80.1,A+,Flag after big move; Tight range; At 10 EMA; At 20 EMA,Flag after big move; Tight range; At 10 EMA; At 20 EMA,Ready,342.0,329.15,3.8,81,337.05,5.9,42.0,3.8,9.2,2.7,4.3,0.54,9,27.6
+VIJAYA,Diagnostics,75.6,75.5,A+,Tight range; At 10 EMA; At 20 EMA,Tight range; At 10 EMA; At 20 EMA,Ready,1579.0,1532.2,3.0,80,1564.7,4.4,24.0,5.7,6.3,0.9,2.9,0.51,5,21.1
+ROLEXRINGS,Metal Fabrication,75.5,73.6,A,At 50 EMA,At 50 EMA,Building,196.45,185.91,5.4,88,186.94,4.9,49.0,15.0,8.7,-3.4,-3.2,0.51,13,35.0
+KDDL,Jewellery,75.3,75.3,A+,Flag after big move; Tight range; At 10 EMA,Flag after big move; Tight range; At 10 EMA,Ready,4777.9,4652.5,2.6,93,4667.1,5.7,48.0,10.2,8.3,1.6,5.4,0.91,9,20.5
+NELCAST,Metal Fabrication,74.8,74.1,A,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA,Flag after big move; At 10 EMA; At 20 EMA; Turning up off EMA,Triggered today,162.59,149.56,8.0,83,152.35,5.3,64.0,11.6,14.4,3.1,3.8,0.9,20,4.2
+MINDACORP,Auto Ancillaries,74.7,77.8,A+,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Turning up off EMA,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Turning up off EMA,Ready,733.0,704.35,3.9,71,730.1,3.6,32.0,4.3,4.1,1.3,2.8,0.7,8,18.0
+MENONBE,Auto Ancillaries,74.7,69.5,A,Flag after big move; At 10 EMA,Flag after big move; At 10 EMA,Ready,344.6,332.0,3.7,98,342.3,8.0,61.0,12.2,21.8,5.5,6.8,0.74,11,9.1
+ROTO,Capital Goods,74.5,76.9,A+,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Turning up off EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Turning up off EMA; Volume dry-up,Triggered today,71.8,68.43,4.7,77,70.5,4.5,45.0,11.8,6.0,1.2,3.0,0.94,13,3.2
+SANATHAN,Textiles,74.4,69.2,A,Flag after big move; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Flag after big move; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Ready,584.95,570.05,2.5,84,574.0,4.6,30.0,7.0,9.5,0.7,1.8,0.8,10,5.6
+MANOMAY,Textiles,74.3,68.2,A,Tight range; Inside day; At 10 EMA,Tight range; Inside day; At 10 EMA,Ready,282.85,275.0,2.8,87,281.4,3.9,24.0,3.0,6.2,1.6,4.4,1.41,4,7.1
+MANCREDIT,NBFC,74.1,84.6,A+,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Ready,265.0,253.85,4.2,82,261.9,4.3,44.0,10.2,6.1,1.8,3.5,0.45,11,1.7
+ENTERO,Medical Distribution,74.1,75.5,A+,Tight range; At 20 EMA; At 50 EMA; Volume dry-up,Tight range; At 20 EMA; At 50 EMA; Volume dry-up,Ready,1849.9,1772.4,4.2,88,1783.4,5.6,49.0,16.6,8.6,-3.8,-3.3,0.66,15,22.3
+NILKAMAL,Consumer Durables,73.8,77.8,A+,At 10 EMA; At 20 EMA; Volume dry-up,At 10 EMA; At 20 EMA; Volume dry-up,Ready,2070.0,2004.1,3.2,84,2018.4,4.3,45.0,11.5,8.7,-0.5,-0.3,0.41,11,5.9
+KROSS,Auto Ancillaries,73.8,70.7,A,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Building,279.95,266.4,4.8,90,269.5,4.7,59.0,17.4,8.5,-2.8,-3.7,0.75,30,23.0
+GALAPREC,Capital Goods,73.2,72.1,A,Flag after big move; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Flag after big move; At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Ready,1168.4,1113.0,4.7,86,1154.6,5.5,36.0,12.5,9.9,0.5,0.5,0.6,14,3.2
+NUVAMA,Asset Management,72.9,76.1,A+,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Ready,1880.0,1839.9,2.1,75,1853.5,4.1,23.0,5.6,7.0,1.0,1.5,0.54,13,44.6
+UNIONBANK,PSU Banks,72.8,67.1,A,Flag after big move; At 10 EMA,Flag after big move; At 10 EMA,Ready,215.84,209.8,2.8,82,212.15,2.8,31.0,3.4,4.9,0.7,3.5,0.87,6,270.8
+HONASA,FMCG Personal Care,72.5,65.6,A,Flag after big move; At 10 EMA; Turning up off EMA,Flag after big move; At 10 EMA; Turning up off EMA,Triggered today,543.0,523.7,3.6,90,538.9,3.8,34.0,2.9,6.9,2.7,5.6,0.99,5,73.8
+MBAPL,Fertilisers & Agrochem,72.1,72.8,A,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; Turning up off EMA,Flag after big move; Tight range; Narrowest in 7; At 10 EMA; Turning up off EMA,Ready,199.49,195.98,1.8,97,198.9,3.7,34.0,4.8,5.4,2.1,3.9,0.91,11,16.8
+TCPLPACK,Packaging & Containers,72.1,71.0,A,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,4355.4,4231.8,2.8,87,4249.7,4.8,26.0,9.9,5.3,-2.1,-2.1,0.55,17,4.1
+KOVAI,Hospitals,72.1,73.1,A,Tight range; At 10 EMA,Tight range; At 10 EMA,Ready,6727.5,6530.0,2.9,75,6565.5,3.1,20.0,3.6,4.1,-0.1,2.0,0.79,5,3.6
+EMCURE,Pharma,71.2,65.6,A,At 20 EMA,At 20 EMA,Ready,2288.0,2217.1,3.1,88,2227.4,3.6,42.0,8.3,8.4,-3.1,-0.8,4.12,16,49.5
+GROWW,Capital Markets,70.7,69.9,A,Flag after big move; Inside day; At 10 EMA,Flag after big move; Inside day; At 10 EMA,Ready,229.68,224.65,2.2,83,226.12,3.3,31.0,3.1,6.0,1.6,3.6,1.28,10,764.4
+ALIVUS,Pharma,70.6,66.2,A,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,1449.5,1400.2,3.4,83,1404.4,3.7,30.0,10.8,4.2,-1.6,-1.6,1.57,16,42.4
+DCBBANK,Private Banks,70.6,69.7,A,Flag after big move; At 20 EMA,Flag after big move; At 20 EMA,Ready,232.65,223.05,4.1,74,224.34,4.1,32.0,7.7,10.4,-0.7,0.9,0.93,5,25.1
+FLUOROCHEM,Specialty Chemicals,70.5,73.1,A,Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,4897.0,4794.1,2.1,81,4872.2,3.6,23.0,2.9,5.5,1.0,2.4,0.73,7,44.2
+TEXINFRA,Real Estate,70.4,66.0,A,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,125.89,121.5,3.5,76,122.28,4.0,20.0,8.5,7.6,-0.6,-0.2,0.85,15,2.1
+AVADHSUGAR,Sugar,70.3,55.9,B,Flag after big move; Turning up off EMA,Flag after big move; Turning up off EMA,Triggered today,945.0,904.15,4.3,97,936.75,5.1,45.0,8.4,12.5,6.6,8.2,0.54,33,5.3
+ENGINERSIN,Infra & Construction,70.2,71.7,A,Flag after big move; At 10 EMA; Volume dry-up,Flag after big move; At 10 EMA; Volume dry-up,Ready,316.9,304.65,3.9,87,306.25,4.0,37.0,5.4,10.3,1.6,2.7,0.51,14,83.0
+LENSKART,Medical Instruments & Supplies,70.1,69.3,A,Tight range; At 20 EMA,Tight range; At 20 EMA,Ready,736.0,715.5,2.8,88,720.25,3.1,24.0,5.6,5.1,-0.6,0.4,1.28,18,258.9
+AVTNPL,Specialty Chemicals,70.0,70.2,A,Flag after big move; Inside day; At 10 EMA; Volume dry-up,Flag after big move; Inside day; At 10 EMA; Volume dry-up,Ready,105.03,100.61,4.2,88,104.21,5.1,31.0,3.9,10.7,3.8,5.3,0.38,10,3.6
+CEMPRO,Infra & Construction,70.0,71.4,A,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,1339.5,1292.0,3.5,87,1324.3,4.6,37.0,9.1,12.0,-2.4,-1.1,0.38,5,38.5
+PROTEAN,IT Services,69.7,76.3,A+,Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Ready,727.0,689.0,5.2,72,693.05,5.1,27.0,6.2,6.8,-0.1,1.5,0.73,13,23.6
+GUFICBIO,Pharma,69.4,67.4,A,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up,Ready,433.5,425.56,1.8,73,431.95,4.6,31.0,12.6,5.3,0.8,0.5,0.9,14,2.7
+PERMAGN,Electricals & Power Equipment,69.3,72.6,A,Flag after big move; Tight range; At 10 EMA,Flag after big move; Tight range; At 10 EMA,Ready,1348.2,1286.0,4.6,91,1307.7,8.4,94.0,16.3,12.0,3.7,9.4,1.26,5,3.6
+RPEL,Chemicals,69.3,67.0,A,Flag after big move; At 10 EMA,Flag after big move; At 10 EMA,Ready,2034.0,1979.5,2.7,95,2017.7,4.5,34.0,1.6,8.4,3.7,6.1,0.85,10,18.7
+PPLPHARMA,Pharma,69.0,63.2,B,Flag after big move; At 10 EMA,Flag after big move; At 10 EMA,Ready,251.46,243.66,3.1,85,247.45,3.5,37.0,2.5,9.3,2.8,4.4,0.81,11,99.3
+WHEELS,Auto Ancillaries,68.8,60.8,B,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up,Ready,2286.0,2160.5,5.5,97,2237.9,5.2,32.0,12.2,14.4,0.8,0.0,0.45,13,12.3
+TANLA,Software,68.7,71.2,A,Flag after big move; At 10 EMA; At 20 EMA,Flag after big move; At 10 EMA; At 20 EMA,Ready,684.5,652.05,4.7,79,662.4,4.9,54.0,10.4,12.6,1.4,2.0,0.58,13,46.9
+AAREYDRUGS,Pharma,68.2,62.3,B,Tight range; Narrowest in 7; At 20 EMA; At 50 EMA,Tight range; Narrowest in 7; At 20 EMA; At 50 EMA,Ready,111.47,107.6,3.5,84,108.76,5.0,17.0,7.0,6.6,-1.9,-1.5,0.78,7,2.5
+NRL,Waste Management,68.1,63.1,B,Flag after big move; At 20 EMA,Flag after big move; At 20 EMA,Ready,189.0,175.51,7.1,98,177.61,5.9,32.0,11.2,10.5,-1.1,0.5,2.17,8,1.8
+KOPRAN,Pharma,68.0,58.2,B,Flag after big move; Turning up off EMA,Flag after big move; Turning up off EMA,Triggered today,303.0,282.0,6.9,96,297.8,6.2,37.0,1.9,14.5,7.1,9.3,1.12,5,10.9
+KALYANKJIL,Jewellery,68.0,64.4,B,Flag after big move; Turning up off EMA; Breakout today,Flag after big move; Turning up off EMA; Breakout today,Building,712.55,691.8,2.9,92,710.95,5.1,49.0,2.5,12.5,6.3,10.3,1.23,11,996.4
+ZIMLAB,Pharma,68.0,58.9,B,Flag after big move,Flag after big move,Ready,159.0,153.01,3.8,94,154.93,6.4,36.0,5.8,14.1,5.2,7.8,0.92,5,1.3
+LALPATHLAB,Diagnostics,67.8,65.1,A,Tight range; At 10 EMA; At 20 EMA; At 50 EMA,Tight range; At 10 EMA; At 20 EMA; At 50 EMA,Ready,2073.2,1981.0,4.4,75,1990.8,3.3,16.0,4.2,4.8,-0.5,0.1,0.99,15,51.0
+63MOONS,Software,67.5,68.5,A,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,894.4,863.05,3.5,82,885.05,4.9,32.0,11.9,6.8,-0.1,-1.1,0.46,6,22.7
+SUNTV,Broadcasting,67.3,65.8,A,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; Volume dry-up,Ready,657.8,645.0,1.9,85,655.0,4.7,26.0,8.2,10.1,0.5,1.6,0.76,8,30.3
+AURUM,Real Estate,67.2,62.0,B,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Ready,227.5,218.42,4.0,73,219.74,4.1,25.0,18.1,7.5,0.5,1.1,0.27,31,2.3
+CPPLUS,Building Products,67.1,67.8,A,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Flag after big move; Tight range; At 10 EMA; Volume dry-up,Ready,4345.0,4259.6,2.0,95,4274.3,3.8,39.0,7.5,5.9,1.6,3.2,0.78,33,70.0
+MAZDA,Capital Goods,66.5,64.6,B,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up,Ready,295.9,285.35,3.6,77,290.9,5.4,42.0,15.2,12.9,3.4,3.2,0.55,18,1.0
+POONAWALLA,NBFC,66.0,75.3,A+,Flag after big move; Inside day; At 10 EMA,Flag after big move; Inside day; At 10 EMA,Ready,520.5,502.05,3.5,72,503.9,3.3,35.0,5.3,6.5,-0.1,2.0,0.48,5,76.2
+ISGEC,Capital Goods,65.9,63.9,B,At 20 EMA; Volume dry-up,At 20 EMA; Volume dry-up,Ready,1025.0,986.0,3.8,76,990.9,3.2,23.0,5.1,5.9,-1.4,0.3,0.93,4,4.2
+ROSSTECH,Defence,65.9,51.5,C,Flag after big move; At 10 EMA; Turning up off EMA; Volume dry-up,Flag after big move; At 10 EMA; Turning up off EMA; Volume dry-up,Triggered today,1611.7,1534.9,4.8,96,1585.8,5.1,65.0,6.7,14.8,4.8,6.1,0.3,39,13.3
+MMP,Metals & Mining,65.9,67.3,A,Flag after big move; Inside day; At 10 EMA; At 20 EMA; At 50 EMA,Flag after big move; Inside day; At 10 EMA; At 20 EMA; At 50 EMA,Ready,480.45,457.0,4.9,92,460.5,6.0,42.0,11.4,10.6,0.4,1.3,0.45,33,1.6
+AMAGI,Software,65.6,66.4,A,At 10 EMA; At 20 EMA; At 50 EMA,At 10 EMA; At 20 EMA; At 50 EMA,Ready,608.2,574.39,5.6,79,575.1,3.7,18.0,6.0,7.1,-0.1,1.0,0.77,18,11.2
+FREDUN,Pharma,65.5,60.6,B,Inside day; Narrowest in 7; At 10 EMA,Inside day; Narrowest in 7; At 10 EMA,Ready,1743.9,1700.0,2.5,76,1721.9,5.0,33.0,1.8,7.4,2.8,6.4,0.63,3,12.5
+ASTRAMICRO,Defence,65.3,53.0,C,At 10 EMA,At 10 EMA,Ready,1778.0,1712.0,3.7,88,1716.8,3.9,25.0,6.4,12.4,1.8,3.2,0.88,13,43.3
+TASTYBITE,FMCG Foods,65.3,67.8,A,Tight range; At 20 EMA; At 50 EMA,Tight range; At 20 EMA; At 50 EMA,Ready,10634.0,10130.0,4.7,75,10189.0,5.4,36.0,13.3,8.4,-1.3,-0.9,0.67,10,4.7
+MODIS,Real Estate,65.3,56.3,B,At 10 EMA; At 20 EMA,At 10 EMA; At 20 EMA,Ready,457.3,421.52,7.8,82,450.2,5.2,33.0,6.2,18.8,-0.2,2.0,0.16,3,2.1
+NGLFINE,Pharma,65.0,55.4,B,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Ready,2881.0,2800.0,2.8,90,2868.3,4.7,30.0,11.8,6.1,1.9,2.1,0.56,38,1.3
+STEELCAS,Steel,64.8,66.7,A,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,369.2,357.35,3.2,87,363.9,4.9,27.0,8.8,6.7,0.3,0.3,0.62,8,2.2
+WESTLIFE,QSR & Restaurants,64.6,69.6,A,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,632.7,614.6,2.9,78,619.95,4.2,41.0,14.3,8.8,-2.2,-2.3,0.34,8,10.9
+INDHOTEL,Hotels,64.6,55.9,B,Flag after big move; At 10 EMA; Turning up off EMA,Flag after big move; At 10 EMA; Turning up off EMA,Ready,921.0,905.65,1.7,85,921.0,2.5,31.0,0.5,4.9,2.3,4.5,0.67,5,399.7
+ONEPOINT,Specialty Business Services,64.5,60.2,B,Flag after big move; Narrowest in 7,Flag after big move; Narrowest in 7,Ready,77.89,76.03,2.4,90,77.18,5.1,64.0,11.9,14.5,4.5,4.9,0.66,33,14.9
+BANKINDIA,PSU Banks,64.5,56.8,B,Narrowest in 7; At 10 EMA,Narrowest in 7; At 10 EMA,Ready,165.56,162.28,2.0,74,164.86,3.1,37.0,2.4,5.6,2.4,6.1,0.78,3,189.1
+ARHAM,Electronics Manufacturing,64.1,63.2,B,Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Ready,221.2,216.43,2.2,86,218.16,5.4,26.0,6.6,7.3,1.9,2.1,1.36,18,2.7
+OPTIEMUS,Electronics & Computer Distribution,63.7,58.1,B,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,762.95,745.35,2.3,92,750.1,5.5,72.0,18.9,7.7,-1.8,-2.6,0.28,39,18.0
+MANORAMA,FMCG Foods,63.6,64.6,B,At 20 EMA,At 20 EMA,Ready,1885.1,1840.8,2.4,77,1858.9,3.8,30.0,14.0,6.6,-0.9,-1.4,0.98,13,20.4
+GABRIEL,Auto Ancillaries,63.4,58.1,B,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,1500.0,1440.0,4.0,79,1450.9,4.5,31.0,14.1,10.0,-3.5,-2.7,0.8,13,32.6
+FRONTSP,Metal Fabrication,62.4,57.4,B,Flag after big move; Volume dry-up,Flag after big move; Volume dry-up,Ready,1552.1,1505.6,3.0,75,1516.8,5.4,40.0,9.3,13.3,3.9,6.1,1.65,13,3.2
+NYKAA,Internet & E-commerce,62.4,58.8,B,Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Tight range; Inside day; Narrowest in 7; At 10 EMA; At 20 EMA,Ready,363.4,357.0,1.8,78,360.4,2.7,18.0,2.1,4.1,0.7,1.4,0.89,11,148.1
+MAXESTATES,Real Estate,62.0,50.3,C,Tight range; Inside day; At 10 EMA,Tight range; Inside day; At 10 EMA,Ready,616.25,606.2,1.6,85,614.9,3.8,58.0,5.8,4.0,2.2,5.7,0.27,46,4.9
+CUB,Private Banks,61.9,56.9,B,At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA,At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA,Triggered today,237.18,227.6,4.0,72,236.7,3.8,23.0,6.8,10.7,0.7,1.8,1.39,6,85.8
+PNBHOUSING,Housing Finance,61.4,65.0,A,Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; At 50 EMA,Tight range; Narrowest in 7; At 10 EMA; At 20 EMA; At 50 EMA,Ready,1175.5,1150.6,2.1,73,1160.0,2.9,16.0,5.4,4.1,-0.1,0.9,0.77,5,63.2
+TGVSL,Chemicals,61.0,61.9,B,Tight range; Volume dry-up,Tight range; Volume dry-up,Building,121.1,116.98,3.4,70,117.95,4.4,27.0,14.4,7.5,-3.4,-3.0,0.44,13,2.9
+WELSPUNLIV,Textiles,60.8,44.3,C,Inside day; At 10 EMA,Inside day; At 10 EMA,Ready,292.6,282.0,3.6,97,288.75,5.1,44.0,1.8,10.9,4.4,9.1,0.76,2,140.0
+SBIN,PSU Banks,60.6,51.8,C,Tight range; At 10 EMA,Tight range; At 10 EMA,Ready,1136.8,1121.8,1.3,71,1133.5,2.3,26.0,4.1,3.8,0.4,3.2,0.72,6,1714.8
+DHAMPURSUG,Sugar,60.6,44.1,C,Flag after big move; Inside day,Flag after big move; Inside day,Building,203.5,195.22,4.1,87,197.84,5.8,48.0,9.9,27.0,7.8,11.5,2.4,33,8.7
+SKYGOLD,Jewellery,60.0,50.5,C,Flag after big move; At 20 EMA,Flag after big move; At 20 EMA,Building,974.6,926.0,5.0,97,950.4,6.0,48.0,12.3,21.2,6.1,4.9,1.23,29,110.9
+KTKBANK,Private Banks,59.7,50.5,C,At 50 EMA,At 50 EMA,Building,331.45,322.0,2.9,82,327.5,3.4,29.0,11.7,6.9,-2.1,-2.2,0.81,10,55.5
+TBZ,Jewellery,59.2,48.6,C,At 20 EMA; At 50 EMA; Still deep,At 20 EMA; At 50 EMA; Still deep,Building,576.0,561.2,2.6,99,569.45,5.5,96.0,27.8,18.9,0.4,-2.3,0.12,30,5.6
+BIL,Footwear & Accessories,59.0,59.1,B,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,1053.4,1010.1,4.1,85,1045.4,6.4,29.0,13.7,12.2,1.3,0.8,1.91,12,2.3
+TECHNOCRAF,Infrastructure Operations,58.9,50.7,C,Flag after big move; Turning up off EMA; Breakout today,Flag after big move; Turning up off EMA; Breakout today,Extended,562.85,522.31,7.2,92,553.75,4.8,32.0,2.6,13.5,8.1,10.0,0.72,19,45.5
+AUROPHARMA,Pharma,58.7,47.9,C,Tight range; Narrowest in 7; At 10 EMA,Tight range; Narrowest in 7; At 10 EMA,Ready,1859.5,1824.0,1.9,83,1830.0,2.4,20.0,1.6,4.0,0.5,1.9,1.23,14,230.0
+ABCAPITAL,Financial Conglomerates,58.5,56.9,B,At 20 EMA,At 20 EMA,Ready,423.7,410.3,3.2,70,412.7,2.7,28.0,3.5,5.7,-0.6,1.1,1.53,5,100.2
+DPABHUSHAN,Jewellery,57.8,48.9,C,At 20 EMA; At 50 EMA; Overhead supply; Still deep,At 20 EMA; At 50 EMA; Overhead supply; Still deep,Building,1889.0,1835.0,2.9,91,1843.7,4.9,93.0,26.1,9.5,-0.4,-2.2,0.18,33,2.8
+KABRAEXTRU,Capital Goods,57.6,44.0,C,At 10 EMA; Turning up off EMA; Volume dry-up,At 10 EMA; Turning up off EMA; Volume dry-up,Triggered today,762.9,726.1,4.8,99,762.9,4.7,83.0,14.2,8.4,4.6,4.8,0.18,44,2.5
+LUMAXTECH,Auto Ancillaries,57.4,45.6,C,At 10 EMA; Volume dry-up,At 10 EMA; Volume dry-up,Ready,2459.9,2393.6,2.7,89,2408.5,4.9,48.0,5.1,9.8,1.4,4.5,0.59,2,26.2
+RAMBHAJO,Jewellery,57.4,50.1,C,At 20 EMA; Still deep,At 20 EMA; Still deep,Building,315.0,304.0,3.5,85,312.3,5.9,68.0,23.2,13.4,-2.2,-3.1,0.19,29,1.9
+PAYTM,Software,57.3,51.6,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,1787.0,1725.3,3.5,86,1747.0,3.7,26.0,10.9,8.0,-2.0,-1.7,1.5,12,530.9
+JAYBARMARU,Auto Ancillaries,57.1,48.9,C,Inside day; Narrowest in 7; At 10 EMA,Inside day; Narrowest in 7; At 10 EMA,Ready,134.4,129.42,3.7,77,132.83,4.6,28.0,4.0,8.0,3.0,4.9,2.33,37,13.2
+OMAXAUTO,Auto Ancillaries,57.1,44.3,C,Flag after big move,Flag after big move,Building,220.8,211.81,4.1,92,218.82,5.3,51.0,9.8,27.2,6.2,7.9,1.36,34,1.1
+CYIENTDLM,Defence,57.0,38.5,C,Flag after big move; At 50 EMA; Volume dry-up,Flag after big move; At 50 EMA; Volume dry-up,Building,865.25,836.8,3.3,94,860.6,5.1,33.0,18.9,16.7,5.4,5.7,0.84,33,16.7
+CEIGALL,Infra & Construction,56.8,53.3,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Triggered today,379.7,361.35,4.8,80,377.05,3.2,15.0,7.1,8.2,-0.2,-1.0,0.7,19,5.9
+COFORGE,IT Services,56.3,55.1,B,Narrowest in 7; At 10 EMA; At 20 EMA,Narrowest in 7; At 10 EMA; At 20 EMA,Ready,2084.3,2039.6,2.1,74,2063.0,3.7,21.0,5.6,9.0,-0.1,0.7,3.69,5,476.7
+TATVA,Specialty Chemicals,55.8,51.4,C,Flag after big move; At 50 EMA; Volume dry-up,Flag after big move; At 50 EMA; Volume dry-up,Triggered today,1706.4,1641.0,3.8,78,1696.2,3.6,39.0,19.7,10.8,4.0,3.3,0.6,29,6.1
+SATIN,NBFC,55.5,56.6,B,At 50 EMA,At 50 EMA,Building,247.0,238.98,3.2,80,242.87,3.4,37.0,11.2,12.3,-2.5,-2.7,0.39,12,5.5
+HMAAGRO,FMCG Foods,55.5,46.3,C,Narrowest in 7; At 10 EMA,Narrowest in 7; At 10 EMA,Ready,42.4,39.37,7.1,96,41.82,9.9,113.0,14.6,27.5,7.9,20.4,4.18,3,19.0
+ACUTAAS,Specialty Chemicals,55.5,46.1,C,Narrowest in 7; At 10 EMA,Narrowest in 7; At 10 EMA,Ready,4135.0,4045.2,2.2,94,4135.0,3.7,35.0,0.7,4.7,2.4,5.0,0.78,2,161.2
+PWL,Education & Training Services,55.2,53.5,C,At 10 EMA,At 10 EMA,Ready,141.35,136.1,3.7,78,136.51,4.3,29.0,5.8,8.5,0.8,2.1,0.62,36,93.2
+SHRINGARMS,Jewellery,55.1,48.1,C,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up; Overhead supply,Flag after big move; At 20 EMA; At 50 EMA; Volume dry-up; Overhead supply,Building,274.4,265.0,3.4,80,268.75,6.1,64.0,19.9,16.0,2.9,0.4,0.25,30,19.8
+ADANIPORTS,Shipping,55.1,46.9,C,At 10 EMA; At 20 EMA; Turning up off EMA,At 10 EMA; At 20 EMA; Turning up off EMA,Triggered today,1919.8,1868.9,2.7,75,1904.0,2.4,18.0,3.8,5.4,0.5,1.0,0.88,14,457.6
+JLHL,Hospitals,55.0,47.3,C,At 10 EMA,At 10 EMA,Ready,337.0,321.05,4.7,73,324.05,6.2,53.0,9.4,20.8,2.5,7.2,1.08,3,3.3
+YUKEN,Capital Goods,55.0,44.4,C,Flag after big move; At 20 EMA; At 50 EMA,Flag after big move; At 20 EMA; At 50 EMA,Ready,1099.9,1072.7,2.5,85,1087.9,5.9,45.0,18.4,11.7,3.0,2.3,0.46,39,1.1
+TVSMOTOR,Automobiles,54.8,50.1,C,Inside day; At 20 EMA; At 50 EMA,Inside day; At 20 EMA; At 50 EMA,Ready,4454.0,4333.7,2.7,76,4430.8,2.6,24.0,4.4,7.3,-1.4,-0.4,1.27,14,321.5
+LOKESHMACH,Capital Goods,54.3,40.5,C,At 50 EMA; Still deep; Wide red candles,At 50 EMA; Still deep; Wide red candles,Building,372.9,363.99,2.4,94,368.15,6.0,65.0,24.6,10.1,1.2,0.4,0.58,37,1.5
+MARINE,Electricals & Power Equipment,53.6,47.6,C,Flag after big move; Turning up off EMA,Flag after big move; Turning up off EMA,Triggered today,455.8,420.5,7.7,94,452.6,6.4,39.0,7.8,14.0,6.4,7.3,0.6,38,41.2
+UTTAMSUGAR,Sugar,53.5,31.4,C,Inside day; Narrowest in 7; At 10 EMA,Inside day; Narrowest in 7; At 10 EMA,Ready,399.35,386.0,3.3,93,397.25,5.4,34.0,2.0,14.8,5.0,7.9,1.43,2,7.2
+ONWARDTEC,IT Services,53.0,48.4,C,At 20 EMA; At 50 EMA; Still deep,At 20 EMA; At 50 EMA; Still deep,Building,342.0,334.0,2.3,79,339.5,5.7,80.0,31.5,14.8,1.3,-1.6,0.38,30,1.1
+AEROFLEX,Metal Fabrication,52.9,37.1,C,Flag after big move; At 50 EMA; Volume dry-up; Wide red candles,Flag after big move; At 50 EMA; Volume dry-up; Wide red candles,Building,506.05,495.25,2.1,94,497.85,4.6,34.0,18.9,8.1,1.9,1.0,1.91,33,67.6
+THOMASCOOK,Travel Services,52.6,46.0,C,Flag after big move; Narrowest in 7; Overhead supply,Flag after big move; Narrowest in 7; Overhead supply,Building,133.37,129.32,3.0,76,132.39,6.3,82.0,14.6,20.3,5.0,11.8,0.84,5,21.5
+HILINFRA,Infrastructure Operations,52.5,39.7,C,At 10 EMA; Volume dry-up,At 10 EMA; Volume dry-up,Triggered today,89.58,83.61,6.7,96,88.45,5.2,79.0,1.3,7.9,4.3,10.7,0.41,0,1.9
+ZYDUSLIFE,Pharma,52.0,41.3,C,At 10 EMA; At 20 EMA; At 50 EMA,At 10 EMA; At 20 EMA; At 50 EMA,Ready,1205.1,1187.6,1.5,71,1199.0,2.5,16.0,5.3,8.0,0.4,0.5,0.82,19,162.1
+SHREEPUSHK,Specialty Chemicals,52.0,45.0,C,At 20 EMA; Still deep,At 20 EMA; Still deep,Building,510.4,480.0,6.0,80,505.15,5.6,53.0,22.6,14.6,-0.6,-2.8,0.68,20,3.1
+DELTACORP,Resorts & Casinos,52.0,44.4,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,80.54,75.5,6.3,78,75.88,6.2,72.0,14.4,20.9,-2.1,-2.1,0.52,39,21.5
+SAKAR,Pharma,51.5,33.2,C,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Triggered today,1019.0,973.0,4.5,95,1013.8,4.5,48.0,17.6,7.1,2.3,2.0,0.65,47,7.3
+SHILPAMED,Pharma,51.3,32.8,C,At 50 EMA,At 50 EMA,Ready,924.4,892.55,3.4,95,902.2,5.3,36.0,17.6,12.5,1.7,0.2,0.68,41,63.6
+KRISHANA,Fertilisers & Agrochem,51.2,41.0,C,Narrowest in 7; At 10 EMA,Narrowest in 7; At 10 EMA,Ready,248.5,244.64,1.6,96,247.23,3.9,34.0,3.7,7.2,1.1,3.1,0.9,2,22.8
+SEDEMAC,Auto Ancillaries,51.0,37.4,C,Flag after big move,Flag after big move,Ready,3513.1,3320.1,5.5,84,3337.1,3.9,31.0,8.6,10.2,2.2,4.1,0.54,40,21.6
+SHREEJISPG,Shipping,50.6,32.9,C,At 10 EMA,At 10 EMA,Ready,933.7,923.3,1.1,98,929.7,2.4,28.0,1.6,3.9,1.6,3.5,0.71,2,61.9
+BHEL,Capital Goods,50.5,39.6,C,Narrowest in 7,Narrowest in 7,Building,449.2,440.3,2.0,78,446.5,3.1,15.0,3.8,8.9,3.4,4.5,1.07,33,402.2
+AARTIPHARM,Pharma,50.1,32.6,C,Inside day,Inside day,Ready,1061.0,1035.0,2.5,90,1039.0,4.0,37.0,2.8,6.3,2.1,4.8,0.7,1,48.8
+COMSYN,Packaging & Containers,49.9,35.6,C,Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Tight range; At 10 EMA; At 20 EMA; Volume dry-up,Ready,274.15,263.85,3.8,91,267.45,6.2,54.0,15.2,9.8,0.4,3.1,0.89,49,9.4
+SAMBHV,Steel,49.8,41.8,C,At 10 EMA; Volume dry-up,At 10 EMA; Volume dry-up,Ready,180.7,173.62,3.9,93,174.2,4.6,21.0,4.3,7.0,1.2,3.1,0.28,2,21.8
+JASH,Capital Goods,49.4,39.5,C,At 20 EMA; Volume dry-up,At 20 EMA; Volume dry-up,Ready,534.45,516.05,3.4,73,520.6,4.3,36.0,16.0,7.6,-1.0,-1.4,0.24,42,5.0
+MEESHO,Internet & E-commerce,49.3,35.4,C,At 10 EMA,At 10 EMA,Ready,265.75,257.25,3.2,89,258.7,3.9,32.0,6.1,10.7,0.9,3.4,2.61,2,438.0
+DLF,Real Estate,49.1,32.9,C,At 10 EMA,At 10 EMA,Ready,803.85,788.8,1.9,77,794.9,2.4,26.0,2.6,3.4,0.4,3.2,0.96,2,242.3
+PRESTIGE,Real Estate,48.6,33.4,C,At 10 EMA,At 10 EMA,Ready,1814.1,1775.3,2.1,73,1790.0,3.8,39.0,5.4,12.9,1.6,5.5,2.83,2,101.5
+BELRISE,Auto Ancillaries,48.6,35.5,C,Tight range; At 10 EMA,Tight range; At 10 EMA,Ready,245.79,242.02,1.5,78,242.66,3.4,14.0,4.6,5.7,1.4,3.8,1.27,44,68.5
+ARFIN,Metals & Mining,48.5,41.8,C,Flag after big move; Turning up off EMA; Volume dry-up,Flag after big move; Turning up off EMA; Volume dry-up,Triggered today,101.88,96.28,5.5,88,101.24,4.1,41.0,11.1,10.5,6.0,6.9,0.78,36,13.7
+AEQUS,Defence,48.3,31.2,C,Flag after big move; At 50 EMA,Flag after big move; At 50 EMA,Triggered today,238.75,223.98,6.2,74,236.66,4.3,38.0,19.7,10.3,4.0,3.2,1.06,39,55.9
+YATHARTH,Hospitals,48.3,34.3,C,Narrowest in 7; At 10 EMA; Volume dry-up,Narrowest in 7; At 10 EMA; Volume dry-up,Ready,1113.0,1089.9,2.1,82,1093.3,3.3,44.0,7.7,6.4,0.6,2.5,0.44,50,19.8
+ORIENTHOT,Hotels,48.1,28.4,C,Inside day; At 10 EMA; Volume dry-up,Inside day; At 10 EMA; Volume dry-up,Ready,184.25,179.91,2.4,92,182.03,3.2,30.0,1.6,6.1,1.9,4.3,0.35,1,7.1
+MOLBIO,Medical Devices,47.9,35.4,C,Tight range; At 20 EMA; Volume dry-up,Tight range; At 20 EMA; Volume dry-up,Ready,1505.0,1411.1,6.2,87,1449.2,5.8,82.0,14.1,9.0,-0.9,0.5,0.3,54,59.9
+OMNI,Capital Goods,47.9,37.7,C,At 50 EMA; Still deep,At 50 EMA; Still deep,Building,612.0,580.1,5.2,71,588.5,4.7,43.0,20.5,25.0,4.9,3.0,0.14,23,7.9
+KISSHT,NBFC,47.8,46.6,C,At 20 EMA; Volume dry-up,At 20 EMA; Volume dry-up,Ready,346.8,332.55,4.1,74,334.45,4.7,36.0,13.8,7.9,-0.5,-0.7,0.59,40,24.9
+INDGN,Health Information Services,47.3,36.8,C,At 10 EMA,At 10 EMA,Ready,677.65,663.05,2.2,79,671.55,2.9,21.0,1.1,4.5,1.7,3.7,1.17,2,30.6
+AXISCADES,Infra & Construction,47.2,39.8,C,Flag after big move; At 50 EMA,Flag after big move; At 50 EMA,Ready,1920.0,1880.0,2.1,76,1893.7,4.2,52.0,19.8,11.3,0.6,0.3,0.6,40,24.9
+J&KBANK,Private Banks,47.2,34.3,C,Narrowest in 7,Narrowest in 7,Ready,153.64,147.8,3.8,72,148.51,4.1,53.0,12.7,15.1,-1.7,2.2,2.18,2,47.3
+ASAHIINDIA,Auto Ancillaries,47.2,32.8,C,Narrowest in 7; At 10 EMA,Narrowest in 7; At 10 EMA,Ready,1190.5,1172.1,1.5,80,1180.9,3.2,39.0,2.3,4.7,1.1,4.9,0.63,1,22.0
+LAURUSLABS,Pharma,46.9,25.5,C,Inside day,Inside day,Building,2573.6,2505.0,2.7,97,2571.4,3.5,34.0,1.1,6.9,4.0,7.2,1.17,1,552.1
+WELCORP,Steel,46.8,36.2,C,At 50 EMA,At 50 EMA,Ready,2433.0,2340.6,3.8,96,2364.2,4.6,57.0,18.5,15.1,3.6,3.2,0.4,43,212.8
+BEML,Defence,46.7,25.5,C,Narrowest in 7,Narrowest in 7,Extended,2417.7,2358.9,2.4,85,2380.9,4.7,35.0,2.6,20.6,7.0,11.1,5.02,2,52.6
+TIRUPATIFL,Metal Fabrication,46.6,27.7,C,At 10 EMA; At 20 EMA,At 10 EMA; At 20 EMA,Ready,74.94,71.8,4.2,93,72.09,6.2,32.0,12.4,15.9,-0.0,2.0,0.94,46,2.4
+PETRONET,Oil & Gas,46.6,40.3,C,At 10 EMA,At 10 EMA,Ready,334.7,328.0,2.0,75,331.4,2.1,20.0,1.5,4.4,0.9,2.6,1.15,13,80.1
+ASKAUTOLTD,Auto Ancillaries,46.5,32.9,C,Tight range; At 20 EMA; At 50 EMA; Volume dry-up,Tight range; At 20 EMA; At 50 EMA; Volume dry-up,Ready,651.2,613.5,5.8,76,616.6,4.2,14.0,9.2,6.1,-1.9,-1.2,0.65,47,8.5
+NEOGEN,Specialty Chemicals,46.5,31.3,C,At 10 EMA; Volume dry-up,At 10 EMA; Volume dry-up,Triggered today,3009.9,2822.7,6.2,97,2993.2,5.3,49.0,0.6,10.9,5.2,9.1,0.4,0,23.7
+ANGELONE,Capital Markets,46.4,32.2,C,Narrowest in 7,Narrowest in 7,Building,386.65,377.05,2.5,84,381.6,4.2,45.0,3.9,14.4,4.6,9.3,1.91,2,280.6
+NEULANDLAB,Pharma,45.8,31.1,C,Tight range; At 10 EMA; At 20 EMA; At 50 EMA,Tight range; At 10 EMA; At 20 EMA; At 50 EMA,Ready,21580.0,20915.0,3.1,73,21520.0,3.4,29.0,11.2,4.0,1.7,3.0,0.56,56,87.7
+MAHABANK,PSU Banks,45.8,23.5,C,At 10 EMA,At 10 EMA,Ready,101.0,97.55,3.4,89,99.6,3.2,39.0,1.8,8.1,2.7,6.3,1.11,1,202.6
+QPOWER,Electricals & Power Equipment,45.6,34.9,C,Flag after big move; Turning up off EMA,Flag after big move; Turning up off EMA,Building,1670.9,1612.8,3.5,95,1642.7,5.0,33.0,2.3,14.4,5.7,8.0,1.0,39,49.8
+RGL,Jewellery,45.6,33.2,C,At 50 EMA,At 50 EMA,Ready,152.5,147.61,3.2,81,149.93,5.9,61.0,13.7,14.4,2.9,2.2,0.21,47,4.8
+PGIL,Textiles,45.5,21.8,C,Narrowest in 7,Narrowest in 7,Ready,1554.6,1511.3,2.8,94,1533.8,5.6,34.0,1.3,11.6,4.8,8.6,1.35,0,33.8
+LODHA,Real Estate,45.5,28.7,C,At 10 EMA,At 10 EMA,Ready,1318.2,1248.4,5.3,73,1248.4,4.3,42.0,6.0,10.8,0.7,3.6,1.81,1,173.3
+HLEGLAS,Capital Goods,45.2,33.6,C,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,416.65,403.25,3.2,71,408.9,4.1,59.0,15.4,10.2,1.1,0.1,0.32,48,3.4
+SHADOWFAX,Logistics,45.2,26.7,C,At 10 EMA,At 10 EMA,Ready,320.0,311.0,2.8,91,312.75,4.3,22.0,2.3,6.5,1.6,3.8,1.2,0,95.2
+GMMPFAUDLR,Capital Goods,44.7,25.7,C,Turning up off EMA; Breakout today,Turning up off EMA; Breakout today,Extended,1530.5,1418.1,7.3,94,1513.2,5.8,62.0,1.3,28.9,16.0,19.3,0.63,49,19.3
+DIFFNKG,Capital Goods,44.6,30.2,C,At 10 EMA,At 10 EMA,Ready,456.5,437.5,4.2,79,443.9,4.3,46.0,14.6,8.5,2.5,3.3,0.21,59,2.5
+THELEELA,Hotels,44.5,22.3,C,Breakout today,Breakout today,Ready,744.2,710.5,4.5,94,717.45,3.5,32.0,3.6,10.3,3.0,5.5,1.11,0,27.0
+DHOOTTRANS,Auto Ancillaries,44.4,31.0,C,At 10 EMA; Volume dry-up,At 10 EMA; Volume dry-up,Ready,1710.0,1656.3,3.1,72,1679.9,4.7,53.0,3.2,11.5,3.1,4.8,0.14,53,70.1
+SANGAMIND,Textiles,44.3,21.6,C,Breakout today,Breakout today,Triggered today,734.4,697.95,5.0,88,720.1,4.6,29.0,1.9,9.9,5.0,8.4,0.94,0,3.6
+AERONEU,Packaging & Containers,44.2,30.5,C,At 10 EMA; Breakout today,At 10 EMA; Breakout today,Ready,97.0,94.51,2.6,79,96.9,4.2,48.0,0.1,5.1,4.0,8.4,0.93,0,1.1
+GREAVESCOT,Capital Goods,44.1,23.9,C,Inside day,Inside day,Extended,363.85,343.1,5.7,97,346.3,6.4,113.0,5.1,21.6,11.8,24.8,2.37,1,125.0
+DALMIASUG,Sugar,44.1,18.7,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Ready,511.2,496.2,2.9,87,499.0,5.4,32.0,3.1,16.1,4.3,6.4,1.17,1,9.2
+GNA,Auto Ancillaries,44.0,25.1,C,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Ready,552.0,539.45,2.3,89,543.55,3.9,29.0,16.1,8.7,0.9,-0.2,0.48,46,8.5
+RADICO,Liquor,44.0,30.1,C,Inside day; Narrowest in 7; At 20 EMA,Inside day; Narrowest in 7; At 20 EMA,Ready,4622.6,4565.0,1.2,80,4590.0,2.7,19.0,4.5,5.7,-1.1,-0.0,0.98,2,158.6
+THOMASCOTT,Textiles,43.9,21.0,C,Breakout today,Breakout today,Extended,410.6,361.34,12.0,88,403.35,8.0,77.0,1.8,44.7,23.5,30.8,4.56,0,1.3
+PHOENIXLTD,Real Estate,43.9,23.1,C,At 10 EMA; At 20 EMA; Episodic pivot,At 10 EMA; At 20 EMA; Episodic pivot,Ready,2277.3,2224.9,2.3,83,2255.0,3.9,39.0,12.1,16.0,0.0,2.3,1.95,1,139.9
+SHALPAINTS,Specialty Chemicals,43.8,27.5,C,Breakout today,Breakout today,Building,124.4,115.0,7.6,96,115.98,6.6,64.0,6.8,15.2,8.1,16.0,6.85,0,4.3
+MOTHERSON,Auto Ancillaries,43.7,28.4,C,At 10 EMA; At 20 EMA; At 50 EMA,At 10 EMA; At 20 EMA; At 50 EMA,Ready,167.66,164.55,1.9,77,167.5,3.6,17.0,3.1,7.4,0.9,1.9,1.21,2,287.2
+RBLBANK,Private Banks,43.7,28.9,C,Tight range; At 10 EMA; At 20 EMA; At 50 EMA,Tight range; At 10 EMA; At 20 EMA; At 50 EMA,Ready,395.8,388.2,1.9,72,395.1,2.9,15.0,8.0,4.4,1.0,2.1,1.45,47,110.9
+MILKYMIST,FMCG Foods,43.7,28.2,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Building,366.0,359.2,1.9,96,362.15,4.3,43.0,2.6,6.5,4.8,9.6,0.8,1,20.8
+WELENT,Infra & Construction,43.6,32.6,C,At 10 EMA; Turning up off EMA; Volume dry-up,At 10 EMA; Turning up off EMA; Volume dry-up,Ready,728.85,708.1,2.8,81,720.0,4.1,51.0,14.5,7.2,2.8,3.7,0.3,49,12.6
+SOLARA,Pharma,43.6,28.7,C,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Ready,650.15,634.25,2.4,70,640.7,4.2,56.0,17.2,7.9,0.7,0.0,0.58,53,9.8
+VSSL,Steel,43.5,35.4,C,Tight range; At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA; Volume dry-up,Tight range; At 10 EMA; At 20 EMA; At 50 EMA; Turning up off EMA; Volume dry-up,Ready,381.0,367.35,3.6,82,376.65,3.4,41.0,12.0,4.8,0.9,1.4,0.26,51,2.8
+SWARAJ,Textiles,43.2,18.4,C,Breakout today,Breakout today,Extended,449.9,424.9,5.6,93,436.25,4.8,46.0,3.0,26.2,10.3,15.1,1.61,0,1.7
+BSE,Exchanges & Depositories,43.2,23.5,C,At 10 EMA,At 10 EMA,Ready,4088.0,3961.6,3.1,78,3970.0,3.1,31.0,4.7,9.3,1.1,3.6,0.94,1,1261.3
+DHANBANK,Private Banks,42.8,22.0,C,Breakout today,Breakout today,Building,46.78,42.5,9.1,90,44.44,7.6,54.0,5.0,28.3,10.9,16.1,4.38,0,14.2
+GLENMARK,Pharma,42.7,21.7,C,Narrowest in 7,Narrowest in 7,Extended,2930.9,2887.6,1.5,88,2912.4,3.3,39.0,0.6,8.3,5.0,8.9,1.06,0,193.3
+WINDLAS,Pharma,42.7,27.3,C,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Triggered today,1002.3,939.6,6.3,70,969.45,4.4,46.0,18.0,8.4,1.5,1.4,0.43,58,3.4
+ARTEMISMED,Unclassified,42.6,32.5,C,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,331.8,323.4,2.5,70,324.8,4.0,24.0,14.3,11.1,-0.8,0.4,0.28,45,5.3
+KAPSTON,Specialty Business Services,42.6,24.8,C,Turning up off EMA; Volume dry-up,Turning up off EMA; Volume dry-up,Extended,588.0,569.0,3.2,96,584.2,2.8,24.0,5.2,11.1,5.8,7.5,0.55,45,1.8
+DATAPATTNS,Defence,42.5,22.2,C,At 10 EMA,At 10 EMA,Ready,4493.0,4333.3,3.6,74,4370.0,4.4,22.0,12.6,8.5,2.5,4.3,0.67,56,196.9
+CRAFTSMAN,Auto Ancillaries,42.4,22.7,C,At 10 EMA,At 10 EMA,Ready,12410.0,12000.0,3.3,89,12063.0,3.8,23.0,2.8,9.2,2.0,4.8,1.04,0,41.0
+NPST,Software,42.3,31.2,C,Tight range; Inside day; At 10 EMA; Volume dry-up,Tight range; Inside day; At 10 EMA; Volume dry-up,Ready,1839.0,1781.0,3.2,77,1825.2,4.1,37.0,5.6,6.6,3.0,4.2,0.34,52,2.5
+ITDC,Hotels,42.3,26.0,C,At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,At 10 EMA; At 20 EMA; At 50 EMA; Volume dry-up,Ready,699.85,665.0,5.0,71,668.55,3.6,17.0,9.2,7.5,0.6,1.7,0.72,55,3.8
+MACPOWER,Capital Goods,42.2,20.6,C,Breakout today,Breakout today,Extended,2572.3,2342.6,8.9,98,2555.8,6.4,52.0,0.6,30.8,14.1,16.6,1.54,0,10.6
+NITINSPIN,Textiles,42.2,16.7,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Extended,751.0,733.05,2.4,94,747.15,3.4,27.0,0.8,11.5,5.5,8.3,1.09,1,6.8
+INDOMIM,Metal Fabrication,41.5,19.8,C,At 10 EMA,At 10 EMA,Ready,1415.0,1328.1,6.1,93,1355.8,4.7,41.0,7.0,16.3,2.5,5.5,0.98,1,128.1
+IGIL,Other Precious Metals & Mining,41.3,24.0,C,Breakout today,Breakout today,Extended,497.5,462.98,6.9,91,493.75,4.6,57.0,0.8,20.4,9.2,13.8,1.86,0,45.9
+SBCL,Metal Fabrication,41.1,18.2,C,Turning up off EMA; Wide red candles,Turning up off EMA; Wide red candles,Building,1172.1,1097.0,6.4,96,1153.6,5.7,69.0,5.1,26.0,11.3,13.1,0.28,59,15.7
+JSWINFRA,Shipping,41.1,25.7,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,353.75,344.4,2.6,74,345.4,3.0,18.0,8.0,6.9,-1.3,-0.1,0.62,48,61.5
+SBC,Textiles,41.0,13.5,C,Inside day,Inside day,Building,72.6,71.24,1.9,98,72.39,2.5,21.0,1.5,8.1,3.7,5.6,0.87,1,86.3
+ICICIBANK,Private Banks,40.9,22.4,C,Narrowest in 7; At 10 EMA,Narrowest in 7; At 10 EMA,Ready,1650.0,1633.1,1.0,79,1650.0,2.2,26.0,2.1,6.3,1.6,4.3,1.11,2,2538.9
+KSHINTL,Electricals & Power Equipment,40.8,34.0,C,Tight range; At 20 EMA; At 50 EMA; Volume dry-up,Tight range; At 20 EMA; At 50 EMA; Volume dry-up,Ready,1023.5,993.3,3.0,74,1003.2,4.9,47.0,16.3,5.8,-1.1,-0.8,0.67,56,15.8
+ACE,Tractors & CVs,40.8,21.3,C,Inside day,Inside day,Building,1364.7,1326.1,2.8,88,1335.0,3.8,40.0,2.4,15.9,4.6,9.0,2.86,1,29.3
+VARROC,Auto Ancillaries,40.7,24.3,C,At 20 EMA; At 50 EMA; Volume dry-up,At 20 EMA; At 50 EMA; Volume dry-up,Ready,825.1,802.0,2.8,75,816.7,3.7,15.0,10.5,7.0,1.5,1.4,0.46,48,12.7
+INOXINDIA,Capital Goods,40.7,20.9,C,Inside day,Inside day,Ready,2278.7,2212.1,2.9,90,2224.5,4.6,28.0,4.9,10.2,3.2,6.4,0.76,55,30.9
+WOCKPHARMA,Pharma,40.6,18.0,C,Inside day,Inside day,Building,2460.0,2380.7,3.2,90,2385.0,4.4,39.0,3.2,20.2,6.2,10.7,1.64,1,159.4
+AKUMS,Pharma,40.5,17.7,C,Turning up off EMA,Turning up off EMA,Extended,809.0,777.6,3.9,90,802.95,3.6,17.0,4.3,12.4,6.5,7.7,0.7,47,16.3
+JAYKAY,Specialty Business Services,40.4,27.4,C,At 50 EMA; Overhead supply; Still deep; Wide red candles,At 50 EMA; Overhead supply; Still deep; Wide red candles,Building,203.6,186.86,8.2,76,197.49,5.5,95.0,27.7,17.7,6.1,4.0,0.24,38,4.6
+TIMEX,Jewellery,40.4,21.5,C,Inside day,Inside day,Building,795.95,774.4,2.7,93,785.0,4.0,37.0,1.4,12.4,5.0,7.7,0.77,1,24.3
+LTTS,IT Services,40.3,30.5,C,Inside day; Narrowest in 7; Volume dry-up,Inside day; Narrowest in 7; Volume dry-up,Ready,4410.0,4333.0,1.7,74,4359.4,2.7,25.0,2.1,6.6,1.9,3.8,0.45,2,40.6
+ACMESOLAR,Renewables,40.3,29.6,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,434.0,412.7,4.9,86,412.5,3.3,32.0,13.5,6.5,-1.6,-0.8,0.41,48,30.8
+CENTUM,Electronics Manufacturing,40.3,25.9,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,4250.2,4157.0,2.2,88,4192.8,4.6,54.0,16.1,11.5,1.5,0.9,0.76,47,28.5
+ZENTEC,Defence,40.1,17.7,C,Breakout today,Breakout today,Extended,2010.0,1915.97,4.7,77,1935.3,3.1,37.0,3.7,18.0,7.3,10.1,2.05,0,45.5
+SPAL,Textiles,40.1,20.5,C,Turning up off EMA,Turning up off EMA,Triggered today,1018.3,964.95,5.2,71,994.3,5.0,26.0,9.1,13.3,5.4,7.4,0.59,58,5.9
+PANAMAPET,Oil & Gas,40.1,27.2,C,At 50 EMA,At 50 EMA,Extended,468.9,452.1,3.6,85,463.85,3.2,26.0,15.9,15.1,5.4,5.1,0.69,38,5.2
+FINEORG,Specialty Chemicals,39.8,27.5,C,Narrowest in 7,Narrowest in 7,Ready,5795.0,5711.5,1.4,76,5738.5,3.1,22.0,3.9,8.2,2.0,4.3,1.35,2,9.0
+MTARTECH,Capital Goods,39.7,18.7,C,Episodic pivot,Episodic pivot,Extended,7500.0,6969.49,7.1,92,7037.5,4.7,24.0,14.0,33.1,13.3,14.1,2.4,41,116.1
+HAPPYFORGE,Metal Fabrication,39.6,19.6,C,At 50 EMA,At 50 EMA,Ready,1954.1,1881.3,3.7,84,1894.9,5.2,44.0,19.1,11.0,2.4,2.8,1.54,56,39.0
+DBOL,Farm Products,39.6,17.4,C,Breakout today,Breakout today,Extended,166.5,160.53,3.6,95,162.44,5.6,42.0,2.4,17.8,8.4,13.0,1.84,0,4.5
+JYOTICNC,Capital Goods,39.6,20.1,C,Narrowest in 7,Narrowest in 7,Building,1148.9,1116.3,2.8,87,1126.2,3.8,32.0,2.0,13.2,4.4,6.7,0.83,0,53.1
+SHARDAMOTR,Auto Ancillaries,39.5,19.9,C,Inside day,Inside day,Extended,1144.0,1104.7,3.4,83,1124.8,4.9,45.0,2.1,18.8,9.1,14.6,1.25,1,10.5
+ABDL,Liquor,39.5,19.8,C,Inside day,Inside day,Extended,884.9,852.4,3.7,91,881.4,3.8,36.0,0.8,10.8,5.9,10.6,1.04,1,50.8
+RBA,QSR & Restaurants,39.2,30.6,C,At 50 EMA; Volume dry-up,At 50 EMA; Volume dry-up,Triggered today,91.87,89.36,2.7,78,91.07,3.4,52.0,10.1,5.4,2.1,1.7,0.21,56,17.2
+GRANULES,Pharma,38.9,19.3,C,At 50 EMA,At 50 EMA,Ready,837.95,825.0,1.5,77,834.9,3.6,13.0,9.6,5.3,1.3,1.7,1.11,53,104.1
+YASHO,Specialty Chemicals,38.9,20.9,C,At 50 EMA; Volume dry-up; Overhead supply,At 50 EMA; Volume dry-up; Overhead supply,Building,3689.6,3584.0,2.9,93,3658.5,4.5,18.0,18.1,10.1,3.1,3.2,1.23,38,5.8
+ETERNAL,Internet & E-commerce,38.9,21.2,C,Narrowest in 7; At 10 EMA,Narrowest in 7; At 10 EMA,Ready,374.35,367.65,1.8,83,373.6,2.7,27.0,2.2,5.9,1.0,2.8,0.91,1,786.7
+ORCHPHARMA,Pharma,38.9,19.0,C,Turning up off EMA,Turning up off EMA,Extended,1072.0,1000.0,6.7,78,1063.25,4.9,24.0,7.0,13.3,8.6,11.8,0.86,48,6.4
+TFCILTD,NBFC,38.8,25.4,C,At 10 EMA,At 10 EMA,Ready,175.88,173.75,1.2,98,174.02,2.5,24.0,1.1,2.7,0.9,3.1,0.71,0,146.1
+MANKIND,Pharma,38.8,19.7,C,At 10 EMA,At 10 EMA,Ready,2755.3,2694.6,2.2,75,2723.1,2.2,25.0,1.2,3.1,1.4,3.4,0.85,0,97.8
+INDNIPPON,Auto Ancillaries,38.8,17.0,C,Turning up off EMA,Turning up off EMA,Extended,1358.3,1260.93,7.2,89,1292.8,4.8,51.0,17.3,20.7,9.8,10.3,0.92,55,2.0
+AEGISVOPAK,Oil & Gas Equipment & Services,38.7,22.5,C,Turning up off EMA,Turning up off EMA,Building,308.5,299.85,2.8,83,303.15,4.6,24.0,5.5,12.6,5.6,8.8,0.7,49,13.7
+MWL,Steel,38.4,26.7,C,At 20 EMA; At 50 EMA,At 20 EMA; At 50 EMA,Ready,43.16,41.4,4.1,85,42.06,4.8,34.0,12.4,10.6,-1.5,0.8,0.58,53,3.3
+PRIVISCL,Specialty Chemicals,38.0,26.6,C,At 10 EMA,At 10 EMA,Ready,3735.1,3658.6,2.0,70,3709.3,3.1,18.0,0.7,3.7,2.4,4.6,0.67,0,36.4
+KOTAKBANK,Private Banks,37.7,16.1,C,Inside day; Narrowest in 7,Inside day; Narrowest in 7,Building,519.7,513.45,1.2,84,519.35,2.2,23.0,1.1,5.1,2.3,4.8,0.78,1,951.3
+AETHER,Specialty Chemicals,37.6,18.2,C,Breakout today,Breakout today,Extended,1929.8,1818.8,5.8,95,1917.6,4.1,40.0,0.6,16.9,9.3,13.0,1.41,0,36.3
+FEDERALBNK,Private Banks,37.3,17.6,C,At 20 EMA,At 20 EMA,Ready,362.9,355.3,2.1,77,357.0,2.7,18.0,5.6,6.7,-1.3,-0.1,1.2,1,227.5
+MSTCLTD,Conglomerates,37.2,23.4,C,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; At 50 EMA,Inside day; Narrowest in 7; At 10 EMA; At 20 EMA; At 50 EMA,Ready,691.95,668.85,3.3,80,673.15,5.7,41.0,16.4,11.9,1.4,2.5,1.06,57,18.8
+TIMETECHNO,Packaging & Containers,37.2,21.6,C,Breakout today,Breakout today,Extended,218.6,209.35,4.2,73,214.26,4.1,42.0,2.0,11.0,6.3,10.5,1.89,0,73.1
+GESHIP,Shipping,36.9,15.8,C,Breakout today,Breakout today,Extended,1694.0,1625.0,4.1,85,1662.2,3.4,20.0,1.9,10.7,5.6,7.3,0.81,0,94.1
+SHRIPISTON,Auto Ancillaries,36.6,16.1,C,At 50 EMA,At 50 EMA,Ready,4373.7,4275.4,2.2,81,4298.2,2.6,17.0,11.2,9.0,0.9,0.4,0.82,44,15.4
+SHYAMMETL,Steel,36.6,22.3,C,Inside day,Inside day,Ready,1399.0,1352.0,3.4,90,1360.4,3.6,30.0,4.7,11.2,2.7,4.9,0.66,1,38.7
+FORCEMOT,Automobiles,36.5,18.8,C,Breakout today,Breakout today,Extended,22890.0,21589.35,5.7,86,22725.0,3.8,41.0,0.7,14.0,8.9,13.3,1.67,0,178.7
+AZAD,Capital Goods,36.4,17.9,C,At 50 EMA,At 50 EMA,Building,2586.0,2520.0,2.6,78,2560.9,4.1,22.0,18.1,11.6,4.7,4.1,1.0,42,115.9
+TORNTPHARM,Pharma,36.2,16.0,C,Inside day,Inside day,Building,5118.0,5026.5,1.8,74,5075.0,2.2,16.0,2.0,5.4,2.5,4.6,2.16,2,168.1
+EIHOTEL,Hotels,36.1,15.2,C,Inside day,Inside day,Extended,363.0,355.0,2.2,75,359.85,3.4,30.0,1.3,10.4,5.8,9.8,1.85,1,12.2
+HAL,Defence,35.8,10.7,C,Breakout today,Breakout today,Extended,5488.0,5382.0,1.9,78,5460.0,2.7,18.0,0.5,12.0,6.7,9.1,2.35,0,427.7
+BOSCHLTD,Auto Ancillaries,35.8,13.4,C,Breakout today,Breakout today,Extended,54390.0,53050.0,2.5,86,53810.0,2.6,25.0,1.1,11.9,5.1,7.4,2.52,0,146.8
+AEROENTER,Capital Goods,35.3,15.7,C,At 50 EMA,At 50 EMA,Triggered today,130.66,125.1,4.3,80,128.01,4.8,35.0,19.8,11.6,1.4,1.1,0.99,57,8.4
+PTCIL,Metal Fabrication,34.7,11.2,C,Narrowest in 7,Narrowest in 7,Extended,26610.0,26200.0,1.5,87,26465.0,3.3,15.0,0.5,10.3,4.9,6.8,1.27,0,47.1
+ABB,Capital Goods,34.5,16.9,C,Breakout today,Breakout today,Building,7520.0,7253.0,3.6,72,7450.0,3.0,24.0,0.9,8.2,4.3,6.2,1.11,0,219.7
+RPGLIFE,Pharma,34.5,14.1,C,At 50 EMA; Overhead supply,At 50 EMA; Overhead supply,Building,2723.6,2684.1,1.5,72,2700.4,3.5,26.0,13.7,12.9,2.6,2.7,0.87,45,1.5
+METROPOLIS,Diagnostics,34.3,14.5,C,Breakout today,Breakout today,Building,625.0,603.15,3.5,72,614.95,3.3,22.0,1.6,10.7,4.9,6.7,2.32,0,12.4
+ADOR,Capital Goods,33.6,16.0,C,At 50 EMA,At 50 EMA,Ready,1470.1,1431.1,2.7,70,1436.6,2.9,23.0,17.0,8.6,1.1,0.9,0.48,59,1.7
+TRENT,Apparel Retail,33.0,16.7,C,Breakout today,Breakout today,Extended,3465.0,3332.86,3.8,78,3450.0,2.5,29.0,0.4,6.2,4.8,7.5,1.06,0,241.5
+SUVEN,Pharma,31.8,10.2,C,At 50 EMA; Still deep,At 50 EMA; Still deep,Building,302.4,290.0,4.1,71,292.1,5.3,36.0,26.1,16.0,4.4,5.2,0.64,58,9.0
+STYLAMIND,Consumer Durables,31.5,15.8,C,At 50 EMA; Volume dry-up; Overhead supply,At 50 EMA; Volume dry-up; Overhead supply,Building,3219.9,3145.0,2.3,74,3196.3,3.0,7.0,7.2,5.7,-0.9,-0.4,0.81,58,6.9
+TECHM,IT Services,30.4,15.5,C,At 10 EMA; At 20 EMA,At 10 EMA; At 20 EMA,Ready,918.0,900.0,2.0,73,906.5,2.5,13.0,4.8,6.1,-0.2,1.0,0.8,1,365.8
+PARACABLES,Telecom Equipment,30.2,15.5,C,At 50 EMA,At 50 EMA,Ready,62.7,60.2,4.0,70,61.07,5.7,22.0,13.9,12.9,1.3,-0.1,1.78,56,11.0
+BALAMINES,Specialty Chemicals,25.4,7.2,C,At 50 EMA; Still deep,At 50 EMA; Still deep,Building,1974.2,1860.6,5.8,70,1925.6,4.2,33.0,26.8,16.9,3.8,3.7,0.87,58,21.3
