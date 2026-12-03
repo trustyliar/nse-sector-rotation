@@ -1,11 +1,10 @@
 # Daily update report
 
-Run: 2026-12-03 12:54 UTC; range 2026-12-03 to 2026-12-03
+Run: 2026-12-03 13:22 UTC; range 2026-12-04 to 2026-12-03
 
 ## Days
 
-- 2026-12-03: 2631 stocks from nse; vs stored: 2631 common, 0 differ >1%, 0 differ >5%, only-NSE 0, only-stored 0; prev-close mismatches 0/2630
-- Yahoo cross-check: 2,631 stock-days compared since 2026-12-03, 0 differ >2% (0 stocks)
+- Yahoo cross-check: 0 stock-days compared since 2026-12-04, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
 
@@ -18,7 +17,7 @@ Run: 2026-12-03 12:54 UTC; range 2026-12-03 to 2026-12-03
 
 ## Moves beyond 21% with no split found (genuine move, listing pop, or check manually)
 
-- 2026-12-03 BONLON-RE: close 0.95 -> 0.68
+none
 
 ## Warnings
 
