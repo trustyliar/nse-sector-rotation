@@ -1,11 +1,10 @@
 # Daily update report
 
-Run: 2026-12-04 14:36 UTC; range 2026-12-04 to 2026-12-04
+Run: 2026-12-04 19:28 UTC; range 2026-12-05 to 2026-12-05
 
 ## Days
 
-- 2026-12-04: 2629 stocks from nse; vs stored: 2628 common, 0 differ >1%, 0 differ >5%, only-NSE 1, only-stored 0; prev-close mismatches 0/2629
-- Yahoo cross-check: 2,629 stock-days compared since 2026-12-04, 0 differ >2% (0 stocks)
+- Yahoo cross-check: 0 stock-days compared since 2026-12-05, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
 
