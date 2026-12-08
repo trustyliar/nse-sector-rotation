@@ -1,10 +1,10 @@
 # Daily update report
 
-Run: 2026-12-08 00:10 UTC; range 2026-12-08 to 2026-12-08
+Run: 2026-12-08 00:31 UTC; range 2026-12-08 to 2026-12-08
 
 ## Days
 
-- 2026-12-08: skipped (nse_error:ReadTimeout)
+- 2026-12-08: skipped (not_published)
 - Yahoo cross-check: 0 stock-days compared since 2026-12-08, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
