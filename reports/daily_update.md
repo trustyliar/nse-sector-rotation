@@ -1,9 +1,10 @@
 # Daily update report
 
-Run: 2026-12-09 15:28 UTC; range 2026-12-10 to 2026-12-09
+Run: 2026-12-10 01:09 UTC; range 2026-12-10 to 2026-12-10
 
 ## Days
 
+- 2026-12-10: skipped (not_published)
 - Yahoo cross-check: 0 stock-days compared since 2026-12-10, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
