@@ -1,6 +1,6 @@
 # Daily update report
 
-Run: 2026-12-18 17:54 UTC; range 2026-12-19 to 2026-12-18
+Run: 2026-12-18 18:52 UTC; range 2026-12-19 to 2026-12-19
 
 ## Days
 
@@ -8,7 +8,6 @@ Run: 2026-12-18 17:54 UTC; range 2026-12-19 to 2026-12-18
 
 ## Corporate-action adjustments recorded
 
-- 2026-12-18 CHOICEIN: factor 0.5 (yahoo_crosscheck)
 - 2026-12-10 KAPSTON: factor 0.2 (yahoo_crosscheck)
 - 2026-12-10 SPAL: factor 0.2 (yahoo_crosscheck)
 
