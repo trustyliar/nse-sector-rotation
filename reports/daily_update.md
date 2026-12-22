@@ -1,11 +1,11 @@
 # Daily update report
 
-Run: 2026-12-22 09:32 UTC; range 2026-12-22 to 2026-12-22
+Run: 2026-12-22 17:43 UTC; range 2026-12-22 to 2026-12-22
 
 ## Days
 
-- 2026-12-22: skipped (not_published)
-- Yahoo cross-check: 0 stock-days compared since 2026-12-22, 0 differ >2% (0 stocks)
+- 2026-12-22: 2646 stocks from nse; prev-close mismatches 0/2646
+- Yahoo cross-check: 2,645 stock-days compared since 2026-12-22, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
 
