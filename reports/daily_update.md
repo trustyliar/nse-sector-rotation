@@ -1,11 +1,13 @@
 # Daily update report
 
-Run: 2026-12-25 21:18 UTC; range 2026-12-25 to 2026-12-26
+Run: 2026-12-28 21:09 UTC; range 2026-12-25 to 2026-12-29
 
 ## Days
 
 - 2026-12-25: skipped (not_published)
-- Yahoo cross-check: 0 stock-days compared since 2026-12-25, 0 differ >2% (0 stocks)
+- 2026-12-28: 2664 stocks from nse; prev-close mismatches 1/2661
+- 2026-12-29: skipped (not_published)
+- Yahoo cross-check: 34 stock-days compared since 2026-12-25, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
 
@@ -17,7 +19,7 @@ Run: 2026-12-25 21:18 UTC; range 2026-12-25 to 2026-12-26
 
 ## Moves beyond 21% with no split found (genuine move, listing pop, or check manually)
 
-none
+- 2026-12-28 MITTAL: close 0.87 -> 8.87
 
 ## Warnings
 
