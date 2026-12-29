@@ -1,11 +1,11 @@
 # Daily update report
 
-Run: 2026-12-29 10:00 UTC; range 2026-12-29 to 2026-12-29
+Run: 2026-12-29 18:19 UTC; range 2026-12-29 to 2026-12-29
 
 ## Days
 
-- 2026-12-29: skipped (not_published)
-- Yahoo cross-check: 0 stock-days compared since 2026-12-29, 0 differ >2% (0 stocks)
+- 2026-12-29: 2653 stocks from nse; prev-close mismatches 0/2653
+- Yahoo cross-check: 2,653 stock-days compared since 2026-12-29, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
 
@@ -15,7 +15,7 @@ Run: 2026-12-29 10:00 UTC; range 2026-12-29 to 2026-12-29
 
 ## Moves beyond 21% with no split found (genuine move, listing pop, or check manually)
 
-none
+- 2026-12-29 CAMLIN-RE1: close 0.02 -> 0.03
 
 ## Warnings
 
