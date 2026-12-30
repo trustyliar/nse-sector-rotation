@@ -1,11 +1,11 @@
 # Daily update report
 
-Run: 2026-12-30 09:51 UTC; range 2026-12-30 to 2026-12-30
+Run: 2026-12-30 18:03 UTC; range 2026-12-30 to 2026-12-30
 
 ## Days
 
-- 2026-12-30: skipped (not_published)
-- Yahoo cross-check: 0 stock-days compared since 2026-12-30, 0 differ >2% (0 stocks)
+- 2026-12-30: 2655 stocks from nse; prev-close mismatches 0/2651
+- Yahoo cross-check: 2,654 stock-days compared since 2026-12-30, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
 
@@ -15,7 +15,9 @@ Run: 2026-12-30 09:51 UTC; range 2026-12-30 to 2026-12-30
 
 ## Moves beyond 21% with no split found (genuine move, listing pop, or check manually)
 
-none
+- 2026-12-30 CAMLIN-RE1: close 0.03 -> 0.04
+- 2026-12-30 CUPID: close 379.30 -> 292.05
+- 2026-12-30 PATANJALI: close 297.00 -> 228.45
 
 ## Warnings
 
