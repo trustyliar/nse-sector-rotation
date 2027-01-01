@@ -1,9 +1,10 @@
 # Daily update report
 
-Run: 2027-01-01 21:20 UTC; range 2027-01-02 to 2027-01-02
+Run: 2027-01-01 22:11 UTC; range 2027-01-02 to 2027-01-02
 
 ## Days
 
+- 2027-01-02: skipped (nse_error:BadZipFile)
 - Yahoo cross-check: 0 stock-days compared since 2027-01-02, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
