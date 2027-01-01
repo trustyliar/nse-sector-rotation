@@ -1,11 +1,10 @@
 # Daily update report
 
-Run: 2027-01-01 18:32 UTC; range 2027-01-01 to 2027-01-01
+Run: 2027-01-01 18:52 UTC; range 2027-01-02 to 2027-01-02
 
 ## Days
 
-- 2027-01-01: 2654 stocks from nse; prev-close mismatches 0/2653
-- Yahoo cross-check: 270 stock-days compared since 2027-01-01, 0 differ >2% (0 stocks)
+- Yahoo cross-check: 0 stock-days compared since 2027-01-02, 0 differ >2% (0 stocks)
 
 ## Corporate-action adjustments recorded
 
